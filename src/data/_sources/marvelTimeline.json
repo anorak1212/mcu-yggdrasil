@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "first-avenger",
+    "title": "Captain America: The First Avenger",
+    "releaseYear": 2011,
+    "timelineYear": "1943-1945",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Arranque cronológico. Presenta el Teseracto que sostiene toda la saga.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers",
+      "winter-soldier",
+      "captain-marvel",
+      "what-if-s1",
+      "agent-carter-s1"
+    ]
+  },
+  {
+    "id": "captain-marvel",
+    "title": "Captain Marvel",
+    "releaseYear": 2019,
+    "timelineYear": "1995",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Origen del motor de la Saga del Infinito. Necesaria antes de Endgame.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "endgame",
+      "wandavision",
+      "ms-marvel",
+      "secret-invasion",
+      "the-marvels"
+    ]
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "releaseYear": 2008,
+    "timelineYear": "2010",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Piedra fundacional. Sin esta película no existe el MCU.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "iron-man-2",
+      "incredible-hulk",
+      "avengers"
+    ]
+  },
+  {
+    "id": "iron-man-2",
+    "title": "Iron Man 2",
+    "releaseYear": 2010,
+    "timelineYear": "2011",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Puente hacia Los Vengadores. Prescindible si tienes prisa.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers",
+      "first-avenger",
+      "iron-man-3",
+      "winter-soldier",
+      "black-widow"
+    ]
+  },
+  {
+    "id": "incredible-hulk",
+    "title": "The Incredible Hulk",
+    "releaseYear": 2008,
+    "timelineYear": "2011",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "La huérfana del MCU. Solo importa por Ross y Blonsky.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers",
+      "shang-chi",
+      "she-hulk",
+      "brave-new-world"
+    ]
+  },
+  {
+    "id": "thor",
+    "title": "Thor",
+    "releaseYear": 2011,
+    "timelineYear": "2011",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Presenta a Loki y el Bifrost. Entrada obligatoria a la fase uno.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers",
+      "thor-dark-world",
+      "ragnarok"
+    ]
+  },
+  {
+    "id": "avengers",
+    "title": "The Avengers",
+    "releaseYear": 2012,
+    "timelineYear": "2012",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "El cruce que define el formato. Imprescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "iron-man-3",
+      "thor-dark-world",
+      "winter-soldier",
+      "age-of-ultron",
+      "homecoming",
+      "loki-s1",
+      "black-widow",
+      "agents-of-shield-s1",
+      "daredevil-nf-s1"
+    ]
+  },
+  {
+    "id": "thor-dark-world",
+    "title": "Thor: The Dark World",
+    "releaseYear": 2013,
+    "timelineYear": "2013",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "El eslabón más débil de la fase dos. El Éter es lo único que cuenta.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "guardians",
+      "age-of-ultron",
+      "ragnarok",
+      "loki-s1",
+      "love-and-thunder"
+    ]
+  },
+  {
+    "id": "iron-man-3",
+    "title": "Iron Man 3",
+    "releaseYear": 2013,
+    "timelineYear": "2012 (Navidad)",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Cierre emocional de Stark. El Mandarín falso envejece mal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "age-of-ultron",
+      "civil-war",
+      "shang-chi",
+      "wonder-man"
+    ]
+  },
+  {
+    "id": "winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "releaseYear": 2014,
+    "timelineYear": "2014",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "La mejor película de la fase dos. Cambia el tablero de SHIELD.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "age-of-ultron",
+      "ant-man",
+      "civil-war",
+      "falcon-winter-soldier",
+      "agents-of-shield-s2"
+    ]
+  },
+  {
+    "id": "guardians",
+    "title": "Guardians of the Galaxy",
+    "releaseYear": 2014,
+    "timelineYear": "2014",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Introduce el espacio cósmico y la Gema del Poder.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "gotg-2",
+      "infinity-war",
+      "what-if-s1"
+    ]
+  },
+  {
+    "id": "gotg-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "releaseYear": 2017,
+    "timelineYear": "2014",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Más corazón que trama. Yondu y Nebula justifican el visionado.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "infinity-war",
+      "gotg-holiday",
+      "gotg-3"
+    ]
+  },
+  {
+    "id": "age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "releaseYear": 2015,
+    "timelineYear": "2015",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Necesaria por Visión, Wanda y el nacimiento de Sokovia.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "ant-man",
+      "civil-war",
+      "ragnarok",
+      "black-panther",
+      "infinity-war",
+      "wandavision",
+      "hawkeye",
+      "visionquest"
+    ]
+  },
+  {
+    "id": "ant-man",
+    "title": "Ant-Man",
+    "releaseYear": 2015,
+    "timelineYear": "2015",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Aporta el reino cuántico, clave cuatro años después.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "civil-war",
+      "ant-man-wasp"
+    ]
+  },
+  {
+    "id": "civil-war",
+    "title": "Captain America: Civil War",
+    "releaseYear": 2016,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Parte el equipo en dos y prepara Infinity War.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "homecoming",
+      "black-panther",
+      "infinity-war",
+      "ant-man-wasp",
+      "falcon-winter-soldier",
+      "black-widow"
+    ]
+  },
+  {
+    "id": "black-panther",
+    "title": "Black Panther",
+    "releaseYear": 2018,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Wakanda entra en el mapa. Imprescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "infinity-war",
+      "falcon-winter-soldier",
+      "wakanda-forever",
+      "eyes-of-wakanda"
+    ]
+  },
+  {
+    "id": "homecoming",
+    "title": "Spider-Man: Homecoming",
+    "releaseYear": 2017,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "El mejor reinicio de Spider-Man hasta la fecha.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "infinity-war",
+      "far-from-home"
+    ]
+  },
+  {
+    "id": "doctor-strange",
+    "title": "Doctor Strange",
+    "releaseYear": 2016,
+    "timelineYear": "2016-2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Abre la puerta de las dimensiones. Obligatoria para el multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "ragnarok",
+      "infinity-war",
+      "what-if-s1",
+      "no-way-home",
+      "multiverse-of-madness"
+    ]
+  },
+  {
+    "id": "ragnarok",
+    "title": "Thor: Ragnarok",
+    "releaseYear": 2017,
+    "timelineYear": "2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Asgard cae y nace el arco de Infinity War.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "infinity-war",
+      "love-and-thunder"
+    ]
+  },
+  {
+    "id": "ant-man-wasp",
+    "title": "Ant-Man and the Wasp",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Puente directo al chasquido y al reino cuántico.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "endgame",
+      "quantumania",
+      "thunderbolts"
+    ]
+  },
+  {
+    "id": "infinity-war",
+    "title": "Avengers: Infinity War",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "La mitad del acontecimiento. Sin ella no se entiende nada.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "ant-man-wasp",
+      "captain-marvel",
+      "endgame",
+      "wandavision"
+    ]
+  },
+  {
+    "id": "endgame",
+    "title": "Avengers: Endgame",
+    "releaseYear": 2019,
+    "timelineYear": "2018-2023",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Cierre de once años y origen real de la fractura temporal.",
+    "continuityErrors": [
+      "El viaje al pasado crea ramas en lugar de sobrescribir, y la propia película lo explica a medias.",
+      "Nebula pasada y presente comparten red neuronal sin que la AVT intervenga."
+    ],
+    "isCanonRetcon": false,
+    "connections": [
+      "far-from-home",
+      "wandavision",
+      "falcon-winter-soldier",
+      "loki-s1",
+      "what-if-s1",
+      "shang-chi",
+      "eternals",
+      "hawkeye",
+      "love-and-thunder",
+      "she-hulk",
+      "wakanda-forever",
+      "gotg-holiday",
+      "quantumania",
+      "gotg-3",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "releaseYear": 2019,
+    "timelineYear": "2024",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Cierre de fase y revelación de identidad. Necesaria.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "no-way-home",
+      "secret-invasion"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s1",
+    "title": "Agents of S.H.I.E.L.D. (Season 1)",
+    "releaseYear": 2013,
+    "timelineYear": "2013-2014",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s2"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s2",
+    "title": "Agents of S.H.I.E.L.D. (Season 2)",
+    "releaseYear": 2014,
+    "timelineYear": "2014-2015",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Nodo troncal del grafo: sin esta pieza la línea no se sostiene.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s3"
+    ]
+  },
+  {
+    "id": "agent-carter-s1",
+    "title": "Agent Carter (Season 1)",
+    "releaseYear": 2015,
+    "timelineYear": "1946",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Precuela directa del Primer Vengador. Encantadora.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agent-carter-s2"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s3",
+    "title": "Agents of S.H.I.E.L.D. (Season 3)",
+    "releaseYear": 2015,
+    "timelineYear": "2015-2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s4"
+    ]
+  },
+  {
+    "id": "daredevil-nf-s1",
+    "title": "Daredevil (Season 1)",
+    "releaseYear": 2015,
+    "timelineYear": "2015",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "La mejor serie de Marvel Television. Origen del Daredevil de Netflix.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-nf-s2"
+    ]
+  },
+  {
+    "id": "jessica-jones-s1",
+    "title": "Jessica Jones (Season 1)",
+    "releaseYear": 2015,
+    "timelineYear": "2015",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Killgrave es el mejor villano televisivo del MCU.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "jessica-jones-s2",
+      "luke-cage-s1",
+      "defenders"
+    ]
+  },
+  {
+    "id": "agent-carter-s2",
+    "title": "Agent Carter (Season 2)",
+    "releaseYear": 2016,
+    "timelineYear": "1947",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Sin Peggy en pantalla completa pierde filo.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "agents-of-shield-s4",
+    "title": "Agents of S.H.I.E.L.D. (Season 4)",
+    "releaseYear": 2016,
+    "timelineYear": "2016-2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s5"
+    ]
+  },
+  {
+    "id": "daredevil-nf-s2",
+    "title": "Daredevil (Season 2)",
+    "releaseYear": 2016,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Frank Castle entra en escena. Puente hacia The Defenders.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-nf-s3",
+      "punisher-nf-s1",
+      "defenders"
+    ]
+  },
+  {
+    "id": "luke-cage-s1",
+    "title": "Luke Cage (Season 1)",
+    "releaseYear": 2016,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "luke-cage-s2",
+      "defenders"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s5",
+    "title": "Agents of S.H.I.E.L.D. (Season 5)",
+    "releaseYear": 2017,
+    "timelineYear": "2017-2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s6"
+    ]
+  },
+  {
+    "id": "inhumans",
+    "title": "Inhumans",
+    "releaseYear": 2017,
+    "timelineYear": "2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "red",
+    "userVerdict": "El fracaso que enterró a los Inhumanos en pantalla.",
+    "continuityErrors": [
+      "Se estrenó en cines IMAX antes que en televisión y no conecta con Agents of S.H.I.E.L.D. pese a compartir especie."
+    ],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "runaways-s1",
+    "title": "Runaways (Season 1)",
+    "releaseYear": 2017,
+    "timelineYear": "2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "runaways-s2"
+    ]
+  },
+  {
+    "id": "iron-fist-s1",
+    "title": "Iron Fist (Season 1)",
+    "releaseYear": 2017,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "iron-fist-s2",
+      "defenders"
+    ]
+  },
+  {
+    "id": "defenders",
+    "title": "The Defenders",
+    "releaseYear": 2017,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Nodo troncal del grafo: sin esta pieza la línea no se sostiene.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-nf-s3",
+      "iron-fist-s2",
+      "luke-cage-s2",
+      "jessica-jones-s2"
+    ]
+  },
+  {
+    "id": "punisher-nf-s1",
+    "title": "The Punisher (Season 1)",
+    "releaseYear": 2017,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "punisher-nf-s2"
+    ]
+  },
+  {
+    "id": "cloak-dagger-s1",
+    "title": "Cloak & Dagger (Season 1)",
+    "releaseYear": 2018,
+    "timelineYear": "2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "cloak-dagger-s2"
+    ]
+  },
+  {
+    "id": "jessica-jones-s2",
+    "title": "Jessica Jones (Season 2)",
+    "releaseYear": 2018,
+    "timelineYear": "2017",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "jessica-jones-s3"
+    ]
+  },
+  {
+    "id": "runaways-s2",
+    "title": "Runaways (Season 2)",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "runaways-s3"
+    ]
+  },
+  {
+    "id": "luke-cage-s2",
+    "title": "Luke Cage (Season 2)",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "iron-fist-s2",
+    "title": "Iron Fist (Season 2)",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "red",
+    "userVerdict": "Prescindible: no aporta canon ni mejora la línea.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "daredevil-nf-s3",
+    "title": "Daredevil (Season 3)",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "green",
+    "userVerdict": "Bullseye y Kingpin. Cierre brutal de la trilogía.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-born-again"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s6",
+    "title": "Agents of S.H.I.E.L.D. (Season 6)",
+    "releaseYear": 2019,
+    "timelineYear": "2019",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [
+      "La temporada se emite un año después del Blip y lo ignora casi por completo."
+    ],
+    "isCanonRetcon": false,
+    "connections": [
+      "agents-of-shield-s7"
+    ]
+  },
+  {
+    "id": "cloak-dagger-s2",
+    "title": "Cloak & Dagger (Season 2)",
+    "releaseYear": 2019,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "runaways-s3"
+    ]
+  },
+  {
+    "id": "runaways-s3",
+    "title": "Runaways (Season 3)",
+    "releaseYear": 2019,
+    "timelineYear": "2019",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "punisher-nf-s2",
+    "title": "The Punisher (Season 2)",
+    "releaseYear": 2019,
+    "timelineYear": "2018",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "punisher-one-last-kill"
+    ]
+  },
+  {
+    "id": "jessica-jones-s3",
+    "title": "Jessica Jones (Season 3)",
+    "releaseYear": 2019,
+    "timelineYear": "2019",
+    "universe": "Earth-616",
+    "era": "sacred_timeline",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "black-widow",
+    "title": "Black Widow",
+    "releaseYear": 2021,
+    "timelineYear": "2016",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Tarde y a destiempo. Solo suma a Natasha.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "hawkeye",
+      "thunderbolts"
+    ]
+  },
+  {
+    "id": "loki-s1",
+    "title": "Loki (Season 1)",
+    "releaseYear": 2021,
+    "timelineYear": "2012 (AVT, fuera del tiempo)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Aquí muere Aquel Que Permanece y nace el multiverso. Nodo bisagra.",
+    "continuityErrors": [
+      "La AVT existe fuera del tiempo, lo que convierte su propia fundación en una paradoja."
+    ],
+    "isCanonRetcon": false,
+    "connections": [
+      "multiverse-of-madness",
+      "quantumania",
+      "loki-s2",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "what-if-s1",
+    "title": "What If…? (Season 1)",
+    "releaseYear": 2021,
+    "timelineYear": "Multiverso",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Antología. Entretenida, prescindible salvo por el Vigilante.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "multiverse-of-madness",
+      "what-if-s2",
+      "marvel-zombies"
+    ]
+  },
+  {
+    "id": "wandavision",
+    "title": "WandaVision",
+    "releaseYear": 2021,
+    "timelineYear": "2023 (post-Blip)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Convierte el duelo en brujería. Origen de la Bruja Escarlata del multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "multiverse-of-madness",
+      "the-marvels",
+      "agatha-all-along",
+      "visionquest"
+    ]
+  },
+  {
+    "id": "shang-chi",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "releaseYear": 2021,
+    "timelineYear": "2024",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Origen limpio. Aporta los Diez Anillos y poco más urgente.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "she-hulk",
+      "wonder-man"
+    ]
+  },
+  {
+    "id": "falcon-winter-soldier",
+    "title": "The Falcon and the Winter Soldier",
+    "releaseYear": 2021,
+    "timelineYear": "2024",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Política y legado del escudo. Contexto para el nuevo Capitán.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "wakanda-forever",
+      "brave-new-world",
+      "thunderbolts"
+    ]
+  },
+  {
+    "id": "eternals",
+    "title": "Eternals",
+    "releaseYear": 2021,
+    "timelineYear": "2024",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Ambiciosa y fría. Los Celestiales importan, el resto se olvida.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "brave-new-world"
+    ]
+  },
+  {
+    "id": "hawkeye",
+    "title": "Hawkeye",
+    "releaseYear": 2021,
+    "timelineYear": "2024 (Navidad)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Navidad y relevo de Ojo de Halcón. Simpática, no esencial.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "echo",
+      "daredevil-born-again",
+      "thunderbolts"
+    ]
+  },
+  {
+    "id": "moon-knight",
+    "title": "Moon Knight",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Autoconclusiva. Buena serie, cero impacto en la línea.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Duelo real por Boseman. Introduce a Namor y el vibranium submarino.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "ironheart"
+    ]
+  },
+  {
+    "id": "she-hulk",
+    "title": "She-Hulk: Attorney at Law",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Prescindible: no aporta canon ni mejora la línea.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-born-again"
+    ]
+  },
+  {
+    "id": "ms-marvel",
+    "title": "Ms. Marvel",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Presenta a Kamala y su mutación. Necesaria antes de The Marvels.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "the-marvels"
+    ]
+  },
+  {
+    "id": "love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Thor en modo comedia. Gorr merecía mejor película.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "werewolf-by-night",
+    "title": "Werewolf by Night",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Especial de terror. Encantador y totalmente prescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "gotg-holiday",
+    "title": "The Guardians of the Galaxy Holiday Special",
+    "releaseYear": 2022,
+    "timelineYear": "2025 (Navidad)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Regalo navideño. Simpatía sin consecuencias.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "gotg-3"
+    ]
+  },
+  {
+    "id": "quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "releaseYear": 2023,
+    "timelineYear": "2025 (y reino cuántico)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Presenta a Kang y hunde el tono. Importante pese a todo.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "loki-s2"
+    ]
+  },
+  {
+    "id": "gotg-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "releaseYear": 2023,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "El mejor cierre de trilogía del MCU reciente.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "secret-invasion",
+    "title": "Secret Invasion",
+    "releaseYear": 2023,
+    "timelineYear": "2026",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Espías sin tensión y un final que no mueve nada. Prescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "the-marvels",
+      "brave-new-world"
+    ]
+  },
+  {
+    "id": "agents-of-shield-s7",
+    "title": "Agents of S.H.I.E.L.D. (Season 7)",
+    "releaseYear": 2020,
+    "timelineYear": "2019-2020 (variante)",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [
+      "El viaje a 1931 abre una variante que la serie nunca reconcilia con el MCU principal."
+    ],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "what-if-s2",
+    "title": "What If…? (Season 2)",
+    "releaseYear": 2023,
+    "timelineYear": "Multiverso",
+    "universe": "Earth-616",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "what-if-s3"
+    ]
+  },
+  {
+    "id": "first-class",
+    "title": "X-Men: First Class",
+    "releaseYear": 2011,
+    "timelineYear": "1944-1962",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "El mejor reinicio mutante. Necesaria para Days of Future Past.",
+    "continuityErrors": [
+      "Xavier queda en silla de ruedas en 1962 y vuelve a caminar en el flashback de X-Men 3.",
+      "Havok es adulto en 1962 y aparece como hermano menor en Apocalipsis (1983) sin envejecer.",
+      "Emma Frost adulta en 1962 contradice su versión adolescente de Origins (1980)."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "days-of-future-past",
+      "apocalypse"
+    ]
+  },
+  {
+    "id": "origins-wolverine",
+    "title": "X-Men Origins: Wolverine",
+    "releaseYear": 2009,
+    "timelineYear": "1845-1980",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Solo sirve para entender los chistes de los créditos de Deadpool 2.",
+    "continuityErrors": [
+      "Xavier aparece caminando y con poderes en 1980 después de quedar parapléjico en 1962.",
+      "Emma Frost es aquí una adolescente y en First Class una adulta, 18 años antes.",
+      "Sabretooth y Wolverine no se reconocen en X-Men (2000) pese a haber luchado juntos en 1979.",
+      "Deadpool queda decapitado y con la boca cosida, incompatible con su curación posterior."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "deadpool"
+    ]
+  },
+  {
+    "id": "x-men",
+    "title": "X-Men",
+    "releaseYear": 2000,
+    "timelineYear": "2000s",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Abre la era mutante en cine. Canon retroactivo por Deadpool y Wolverine.",
+    "continuityErrors": [
+      "Rogue tiene 17 años en 2000 y ya es adulta en Days of Future Past (1973).",
+      "Xavier dice haber conocido a Magneto a los 17, algo que First Class desmiente."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "x2",
+      "origins-wolverine",
+      "logan",
+      "first-class",
+      "deadpool"
+    ]
+  },
+  {
+    "id": "x2",
+    "title": "X2: X-Men United",
+    "releaseYear": 2003,
+    "timelineYear": "2000s",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Lo mejor de la trilogía original. Canon retroactivo.",
+    "continuityErrors": [
+      "La muerte de Jean al final se revierte en X-Men 3 sin explicación en pantalla."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "last-stand"
+    ]
+  },
+  {
+    "id": "last-stand",
+    "title": "X-Men: The Last Stand",
+    "releaseYear": 2006,
+    "timelineYear": "2006",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Desperdicia a Fénix y mata a Xavier por error. Saltable.",
+    "continuityErrors": [
+      "Xavier muere y revive en los créditos transfiriendo su mente a otro cuerpo.",
+      "Magneto pierde los poderes y los recupera en el plano final.",
+      "Fénix se insinúa en X2 y aquí se resuelve de forma que Dark Phoenix ignora."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "the-wolverine",
+      "days-of-future-past"
+    ]
+  },
+  {
+    "id": "the-wolverine",
+    "title": "The Wolverine",
+    "releaseYear": 2013,
+    "timelineYear": "1945 y 2013",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Wolverine en Japón. Correcta, no necesaria.",
+    "continuityErrors": [
+      "El final alternativo de Days of Future Past borra por completo los eventos de esta película."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "days-of-future-past",
+      "logan"
+    ]
+  },
+  {
+    "id": "days-of-future-past",
+    "title": "X-Men: Days of Future Past",
+    "releaseYear": 2014,
+    "timelineYear": "1973 y 2023",
+    "universe": "Earth-10005 (Línea Original)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Borra líneas temporales, literalmente. Necesaria para la rama mutante.",
+    "continuityErrors": [
+      "Es la película que reescribe la saga: lo anterior a 1973 se conserva y lo posterior queda invalidado.",
+      "Los centinelas del futuro usan tecnología imposible para 1973."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "logan",
+      "apocalypse",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "apocalypse",
+    "title": "X-Men: Apocalypse",
+    "releaseYear": 2016,
+    "timelineYear": "1983",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Apocalipsis sin peso. Prescindible.",
+    "continuityErrors": [
+      "Ambientada en 1983 con estética y tecnología de los noventa.",
+      "Magneto destruye Auschwitz en 1983 y la saga nunca vuelve a mencionarlo."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "dark-phoenix",
+      "new-mutants"
+    ]
+  },
+  {
+    "id": "dark-phoenix",
+    "title": "Dark Phoenix",
+    "releaseYear": 2019,
+    "timelineYear": "1992",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Repite el error de Last Stand con menos gracia.",
+    "continuityErrors": [
+      "Mystique muere aquí y sigue viva en el futuro de Days of Future Past (2023).",
+      "El accidente espacial contradice la versión de Fénix de X2 y X-Men 3.",
+      "Jean muere en 1992 y el futuro de 2023 no la menciona."
+    ],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "deadpool",
+    "title": "Deadpool",
+    "releaseYear": 2016,
+    "timelineYear": "2016",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Rompe la cuarta pared y el canon. Imprescindible en su rama.",
+    "continuityErrors": [
+      "Rompe el canon a propósito y se dirige al espectador, así que sus errores son parte del personaje."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "deadpool-2"
+    ]
+  },
+  {
+    "id": "deadpool-2",
+    "title": "Deadpool 2",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Mejor que la primera. Deja a Wade listo para la AVT.",
+    "continuityErrors": [
+      "Los créditos finales matan la línea temporal entera y luego reparan el asesinato de Origins."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "logan",
+    "title": "Logan",
+    "releaseYear": 2017,
+    "timelineYear": "2029 (Futuro)",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "El final que la rama mutante merecía. Ser Ancla de la Tierra-10005.",
+    "continuityErrors": [
+      "Los mutantes se extinguen sin que ninguna película explique el motivo.",
+      "Envejece en 2029 mientras Deadpool y Wolverine la trata como pasado intocable."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "new-mutants",
+    "title": "The New Mutants",
+    "releaseYear": 2020,
+    "timelineYear": "1980s",
+    "universe": "Earth-10005 (Línea Alterada)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Película perdida de Fox. Ni terror ni X-Men.",
+    "continuityErrors": [
+      "Rodada en 2017 y estrenada en 2020, sin conexión real con Dark Phoenix pese a compartir reparto.",
+      "Se anuncia como película de terror y no pertenece a ninguna de las dos líneas con claridad."
+    ],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "fantastic-four-2005",
+    "title": "Fantastic Four",
+    "releaseYear": 2005,
+    "timelineYear": "2005",
+    "universe": "Earth-121698",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Canon por el Vacío y por Doom. Ingenua y querida.",
+    "continuityErrors": [
+      "Doom de esta película convive con el Doom del MCU sin explicación más allá del multiverso."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "rise-silver-surfer",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "rise-silver-surfer",
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "releaseYear": 2007,
+    "timelineYear": "2007",
+    "universe": "Earth-121698",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Galactus en una nube. Curiosa.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "fant4stic",
+    "title": "Fantastic Four (2015)",
+    "releaseYear": 2015,
+    "timelineYear": "2015",
+    "universe": "Earth-15866",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "El desastre que Fox enterró.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "daredevil-2003",
+    "title": "Daredevil (2003)",
+    "releaseYear": 2003,
+    "timelineYear": "2003",
+    "universe": "Earth-701306",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Canon por el Vacío: el Matt Murdock de Affleck existe.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "elektra-2005"
+    ]
+  },
+  {
+    "id": "elektra-2005",
+    "title": "Elektra",
+    "releaseYear": 2005,
+    "timelineYear": "2005",
+    "universe": "Earth-701306",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Spin-off que nadie pidió.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "spider-man-2002",
+    "title": "Spider-Man",
+    "releaseYear": 2002,
+    "timelineYear": "2002",
+    "universe": "Earth-96283",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Canon retroactivo: No Way Home la devuelve al mapa.",
+    "continuityErrors": [
+      "Se convirtió en canon por No Way Home, no por continuidad propia."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "spider-man-2",
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "spider-man-2",
+    "title": "Spider-Man 2",
+    "releaseYear": 2004,
+    "timelineYear": "2004",
+    "universe": "Earth-96283",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "La mejor Spider-Man de su época. Canon retroactivo.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "spider-man-3",
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "spider-man-3",
+    "title": "Spider-Man 3",
+    "releaseYear": 2007,
+    "timelineYear": "2005",
+    "universe": "Earth-96283",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Tres villanos y ningún foco. Solo por el meme.",
+    "continuityErrors": [
+      "El simbionte y Venom se resuelven en veinte minutos y no vuelven a aparecer."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "amazing-spider-man",
+    "title": "The Amazing Spider-Man",
+    "releaseYear": 2012,
+    "timelineYear": "2012",
+    "universe": "Earth-120703",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Garfield funciona, la película no del todo.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "amazing-spider-man-2",
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "amazing-spider-man-2",
+    "title": "The Amazing Spider-Man 2",
+    "releaseYear": 2014,
+    "timelineYear": "2014",
+    "universe": "Earth-120703",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Atropellada y sobrecargada. Canon retroactivo por No Way Home.",
+    "continuityErrors": [
+      "Gwen muere en 2014 y la tercera película quedó cancelada, dejando la línea abierta."
+    ],
+    "isCanonRetcon": true,
+    "connections": [
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "venom",
+    "title": "Venom",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Buddy movie con simbionte. Prescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "venom-carnage"
+    ]
+  },
+  {
+    "id": "venom-carnage",
+    "title": "Venom: Let There Be Carnage",
+    "releaseYear": 2021,
+    "timelineYear": "2021",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Caos sin guion. Solo por la escena post-créditos.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "venom-last-dance",
+      "no-way-home"
+    ]
+  },
+  {
+    "id": "morbius",
+    "title": "Morbius",
+    "releaseYear": 2022,
+    "timelineYear": "2022",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "El meme más caro de Sony.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "madame-web",
+    "title": "Madame Web",
+    "releaseYear": 2024,
+    "timelineYear": "2003 y 2024",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Ni origen ni película. Saltable.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "venom-last-dance",
+    "title": "Venom: The Last Dance",
+    "releaseYear": 2024,
+    "timelineYear": "2024",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Cierre descuidado de una trilogía que nunca encontró tono.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "kraven",
+    "title": "Kraven the Hunter",
+    "releaseYear": 2024,
+    "timelineYear": "2024",
+    "universe": "Earth-688",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Cazador sin presa. Sony cerró su universo con esto.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "into-spider-verse",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "releaseYear": 2018,
+    "timelineYear": "2018",
+    "universe": "Earth-1610B",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Reinventa la animación. Imprescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "across-spider-verse"
+    ]
+  },
+  {
+    "id": "across-spider-verse",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "releaseYear": 2023,
+    "timelineYear": "2023",
+    "universe": "Earth-1610B",
+    "era": "nexus_fracture",
+    "importance": "green",
+    "userVerdict": "Mejor que la primera. Imprescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "blade",
+    "title": "Blade",
+    "releaseYear": 1998,
+    "timelineYear": "1998",
+    "universe": "Blade (New Line)",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Abre el cine de superhéroes moderno. Canon por el Vacío.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "blade-2",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "blade-2",
+    "title": "Blade II",
+    "releaseYear": 2002,
+    "timelineYear": "2002",
+    "universe": "Blade (New Line)",
+    "era": "nexus_fracture",
+    "importance": "yellow",
+    "userVerdict": "Del Toro se divierte. La mejor de la trilogía.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "blade-trinity"
+    ]
+  },
+  {
+    "id": "blade-trinity",
+    "title": "Blade: Trinity",
+    "releaseYear": 2004,
+    "timelineYear": "2004",
+    "universe": "Blade (New Line)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Sin Del Toro y sin rumbo.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "punisher-1989",
+    "title": "The Punisher (1989)",
+    "releaseYear": 1989,
+    "timelineYear": "1989",
+    "universe": "The Punisher (1989)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Dolph Lundgren y poca cosa más.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "punisher-2004",
+    "title": "The Punisher (2004)",
+    "releaseYear": 2004,
+    "timelineYear": "2004",
+    "universe": "The Punisher (2004)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Correcta y olvidada.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "punisher-war-zone",
+    "title": "Punisher: War Zone",
+    "releaseYear": 2008,
+    "timelineYear": "2008",
+    "universe": "Punisher: War Zone",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Ultraviolenta y sin distribución.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "ghost-rider-2007",
+    "title": "Ghost Rider (2007)",
+    "releaseYear": 2007,
+    "timelineYear": "2007",
+    "universe": "Ghost Rider (Sony)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Nicolas Cage al volante. Canon del Vacío por los chistes.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": [
+      "spirit-of-vengeance"
+    ]
+  },
+  {
+    "id": "spirit-of-vengeance",
+    "title": "Ghost Rider: Spirit of Vengeance",
+    "releaseYear": 2011,
+    "timelineYear": "2011",
+    "universe": "Ghost Rider (Sony)",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Secuela peor que el original. Solo por el meme.",
+    "continuityErrors": [],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "hulk-2003",
+    "title": "Hulk (2003)",
+    "releaseYear": 2003,
+    "timelineYear": "2003",
+    "universe": "Earth-400083",
+    "era": "nexus_fracture",
+    "importance": "red",
+    "userVerdict": "Ang Lee hace autoría. No comparte canon con el MCU.",
+    "continuityErrors": [
+      "El origen del Hulk de Ang Lee no comparte canon con The Incredible Hulk (2008)."
+    ],
+    "isCanonRetcon": true,
+    "connections": []
+  },
+  {
+    "id": "deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "releaseYear": 2024,
+    "timelineYear": "2024 (Tierra-10005) y AVT",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "La paradoja del Ser Ancla resuelta a golpes. Nodo central del árbol.",
+    "continuityErrors": [
+      "Wade viaja a 2029, profana la tumba de Logan y sustituye al Ser Ancla con una variante.",
+      "La AVT aparece protegiendo el árbol cuando en Loki T1 su función era podar ramas."
+    ],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-doomsday"
+    ]
+  },
+  {
+    "id": "no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "releaseYear": 2021,
+    "timelineYear": "2024",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Tres Spider-Man y el hechizo que rompe el multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "multiverse-of-madness",
+      "daredevil-born-again",
+      "brand-new-day",
+      "venom-last-dance"
+    ]
+  },
+  {
+    "id": "brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "releaseYear": 2026,
+    "timelineYear": "2028",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Spider-Man sin el hechizo de Strange.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "releaseYear": 2022,
+    "timelineYear": "2025",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Primera grieta abierta en pantalla. Wanda rompe el multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "agatha-all-along"
+    ]
+  },
+  {
+    "id": "agatha-all-along",
+    "title": "Agatha All Along",
+    "releaseYear": 2024,
+    "timelineYear": "2026",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Mejor de lo que parecía. Cierra la grieta de Wanda.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "visionquest"
+    ]
+  },
+  {
+    "id": "visionquest",
+    "title": "VisionQuest",
+    "releaseYear": 2026,
+    "timelineYear": "2028",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Vuelve Visión. Cierre de la trilogía de Wanda.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "echo",
+    "title": "Echo",
+    "releaseYear": 2024,
+    "timelineYear": "2026",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Origen de Maya. Correcta, no urgente.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "daredevil-born-again"
+    ]
+  },
+  {
+    "id": "brave-new-world",
+    "title": "Captain America: Brave New World",
+    "releaseYear": 2025,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Sam Wilson sostiene el escudo. Necesaria para Doomsday.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-doomsday"
+    ]
+  },
+  {
+    "id": "daredevil-born-again",
+    "title": "Daredevil: Born Again",
+    "releaseYear": 2025,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Daredevil vuelve al canon. Necesaria.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "born-again-s2",
+      "punisher-one-last-kill",
+      "brand-new-day"
+    ]
+  },
+  {
+    "id": "thunderbolts",
+    "title": "Thunderbolts*",
+    "releaseYear": 2025,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "El equipo de los que sobran. Mejor de lo esperado.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-doomsday",
+      "brand-new-day"
+    ]
+  },
+  {
+    "id": "born-again-s2",
+    "title": "Daredevil: Born Again (Season 2)",
+    "releaseYear": 2026,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Segunda parte del regreso de Daredevil.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "born-again-s3"
+    ]
+  },
+  {
+    "id": "punisher-one-last-kill",
+    "title": "The Punisher: One Last Kill",
+    "releaseYear": 2026,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Especial de Frank Castle.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "loki-s2",
+    "title": "Loki (Season 2)",
+    "releaseYear": 2023,
+    "timelineYear": "Fuera del tiempo",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Loki sostiene las ramas. Aquí nace Yggdrasil.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-doomsday",
+      "deadpool-wolverine"
+    ]
+  },
+  {
+    "id": "the-marvels",
+    "title": "The Marvels",
+    "releaseYear": 2023,
+    "timelineYear": "2026",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Tres heroínas y un caos. Necesaria por la grieta que abre.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "releaseYear": 2025,
+    "timelineYear": "1960s (Earth-828)",
+    "universe": "Earth-828",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Nueva Tierra-828. Puerta directa a Doomsday.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-doomsday"
+    ]
+  },
+  {
+    "id": "avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "releaseYear": 2026,
+    "timelineYear": "2028",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "El cruce que debería reunir el multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": [
+      "avengers-secret-wars"
+    ]
+  },
+  {
+    "id": "born-again-s3",
+    "title": "Daredevil: Born Again (Season 3)",
+    "releaseYear": 2027,
+    "timelineYear": "2028",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Suma contexto. Se puede saltar sin perder el hilo principal.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "avengers-secret-wars",
+    "title": "Avengers: Secret Wars",
+    "releaseYear": 2027,
+    "timelineYear": "2029",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "green",
+    "userVerdict": "Cierre de la Saga del Multiverso.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "x-men-mcu",
+    "title": "X-Men",
+    "releaseYear": 2028,
+    "timelineYear": "Sin datar",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "red",
+    "userVerdict": "Los mutantes en el MCU. Anuncio, no película todavía.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "ghost-rider",
+    "title": "Ghost Rider",
+    "releaseYear": 2028,
+    "timelineYear": "Sin datar",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "red",
+    "userVerdict": "Anuncio sin datos. Fecha futura.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "black-panther-3",
+    "title": "Black Panther III",
+    "releaseYear": 2028,
+    "timelineYear": "Sin datar",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "red",
+    "userVerdict": "Anuncio sin datos. Fecha futura.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "what-if-s3",
+    "title": "What If…? (Season 3)",
+    "releaseYear": 2024,
+    "timelineYear": "Multiverso",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "red",
+    "userVerdict": "Prescindible: no aporta canon ni mejora la línea.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "your-friendly-neighborhood-spider-man",
+    "title": "Your Friendly Neighborhood Spider-Man",
+    "releaseYear": 2025,
+    "timelineYear": "2025 (universo alterno)",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "red",
+    "userVerdict": "Animación fuera de continuidad. Agradable.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "ironheart",
+    "title": "Ironheart",
+    "releaseYear": 2025,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Riri en solitario. Contexto para Doomsday.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "eyes-of-wakanda",
+    "title": "Eyes of Wakanda",
+    "releaseYear": 2025,
+    "timelineYear": "Antología histórica",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Antología wakandiana. Prescindible.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "marvel-zombies",
+    "title": "Marvel Zombies",
+    "releaseYear": 2025,
+    "timelineYear": "Universo alterno",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Fuera de continuidad. Solo para fans del género.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  },
+  {
+    "id": "wonder-man",
+    "title": "Wonder Man",
+    "releaseYear": 2026,
+    "timelineYear": "2027",
+    "universe": "Earth-616",
+    "era": "yggdrasil_tree",
+    "importance": "yellow",
+    "userVerdict": "Comedia de Hollywood dentro del MCU.",
+    "continuityErrors": [],
+    "isCanonRetcon": false,
+    "connections": []
+  }
+]

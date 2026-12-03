@@ -1,0 +1,1346 @@
+[
+ {
+  "from": "iron-man",
+  "to": "iron-man-2",
+  "kind": "essential",
+  "reason": "Direct sequel; Tony is dying from the thing that saved him in the first film."
+ },
+ {
+  "from": "iron-man",
+  "to": "incredible-hulk",
+  "kind": "optional",
+  "reason": "Only the Stark stinger connects them."
+ },
+ {
+  "from": "iron-man",
+  "to": "avengers",
+  "kind": "essential",
+  "reason": "Tony, Fury and the whole Initiative premise start here."
+ },
+ {
+  "from": "iron-man-2",
+  "to": "avengers",
+  "kind": "essential",
+  "reason": "Introduces Black Widow and Fury's actual pitch for the team."
+ },
+ {
+  "from": "incredible-hulk",
+  "to": "avengers",
+  "kind": "recommended",
+  "reason": "Explains where Banner has been hiding and why he's wanted."
+ },
+ {
+  "from": "thor",
+  "to": "avengers",
+  "kind": "essential",
+  "reason": "Loki's motive and the Tesseract's whereabouts come out of it."
+ },
+ {
+  "from": "first-avenger",
+  "to": "avengers",
+  "kind": "essential",
+  "reason": "Steve's 70-year gap and the Tesseract's origin."
+ },
+ {
+  "from": "iron-man-2",
+  "to": "first-avenger",
+  "kind": "optional",
+  "reason": "Howard Stark's files and the shield prototype are seeded here first."
+ },
+ {
+  "from": "avengers",
+  "to": "iron-man-3",
+  "kind": "essential",
+  "reason": "The entire film is Tony's panic attacks about the New York portal."
+ },
+ {
+  "from": "iron-man-2",
+  "to": "iron-man-3",
+  "kind": "recommended",
+  "reason": "Continues the Stark Industries and Pepper thread."
+ },
+ {
+  "from": "thor",
+  "to": "thor-dark-world",
+  "kind": "essential",
+  "reason": "Direct sequel: Jane, Asgard, Loki's sentence."
+ },
+ {
+  "from": "avengers",
+  "to": "thor-dark-world",
+  "kind": "essential",
+  "reason": "Loki is in a cell because of what he did on Earth."
+ },
+ {
+  "from": "first-avenger",
+  "to": "winter-soldier",
+  "kind": "essential",
+  "reason": "Bucky is the whole film. You need to have watched him fall."
+ },
+ {
+  "from": "avengers",
+  "to": "winter-soldier",
+  "kind": "essential",
+  "reason": "S.H.I.E.L.D.'s post-New York paranoia is the premise."
+ },
+ {
+  "from": "iron-man-2",
+  "to": "winter-soldier",
+  "kind": "recommended",
+  "reason": "Natasha's S.H.I.E.L.D. double-life pays off here."
+ },
+ {
+  "from": "thor-dark-world",
+  "to": "guardians",
+  "kind": "optional",
+  "reason": "The Collector and the Aether get a two-minute callback."
+ },
+ {
+  "from": "avengers",
+  "to": "age-of-ultron",
+  "kind": "essential",
+  "reason": "Same team, and Loki's scepter is the seed of Ultron."
+ },
+ {
+  "from": "winter-soldier",
+  "to": "age-of-ultron",
+  "kind": "essential",
+  "reason": "S.H.I.E.L.D. is gone, and the Maximoffs were literally in its stinger."
+ },
+ {
+  "from": "iron-man-3",
+  "to": "age-of-ultron",
+  "kind": "recommended",
+  "reason": "Tony's fear of failing to protect the world becomes Ultron."
+ },
+ {
+  "from": "thor-dark-world",
+  "to": "age-of-ultron",
+  "kind": "recommended",
+  "reason": "Thor's Infinity Stone hunch starts from the Aether."
+ },
+ {
+  "from": "winter-soldier",
+  "to": "ant-man",
+  "kind": "recommended",
+  "reason": "Explains the Falcon fight and why S.H.I.E.L.D. isn't around."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "ant-man",
+  "kind": "recommended",
+  "reason": "Set right after; the new Avengers compound is the set piece."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "civil-war",
+  "kind": "essential",
+  "reason": "Sokovia is the reason the Accords exist."
+ },
+ {
+  "from": "winter-soldier",
+  "to": "civil-war",
+  "kind": "essential",
+  "reason": "Bucky's status is the fault line the team splits along."
+ },
+ {
+  "from": "ant-man",
+  "to": "civil-war",
+  "kind": "recommended",
+  "reason": "Scott shows up recruited and out of nowhere otherwise."
+ },
+ {
+  "from": "iron-man-3",
+  "to": "civil-war",
+  "kind": "optional",
+  "reason": "Tony's guilt arc has been building since Ultron."
+ },
+ {
+  "from": "guardians",
+  "to": "gotg-2",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "civil-war",
+  "to": "homecoming",
+  "kind": "essential",
+  "reason": "Picks up minutes after, from Peter's camcorder."
+ },
+ {
+  "from": "avengers",
+  "to": "homecoming",
+  "kind": "essential",
+  "reason": "Toomes' whole business is cleaning up the Battle of New York."
+ },
+ {
+  "from": "thor",
+  "to": "ragnarok",
+  "kind": "essential",
+  "reason": "Asgard, Odin and Loki."
+ },
+ {
+  "from": "thor-dark-world",
+  "to": "ragnarok",
+  "kind": "recommended",
+  "reason": "Loki is on the throne when this opens."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "ragnarok",
+  "kind": "essential",
+  "reason": "Thor left to chase his vision, and Hulk left in a Quinjet."
+ },
+ {
+  "from": "doctor-strange",
+  "to": "ragnarok",
+  "kind": "recommended",
+  "reason": "Strange's cameo assumes you know who he is."
+ },
+ {
+  "from": "civil-war",
+  "to": "black-panther",
+  "kind": "essential",
+  "reason": "T'Challa's father died in it; Everett Ross carries over."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "black-panther",
+  "kind": "recommended",
+  "reason": "Klaue lost his arm there, and that is where the vibranium trail starts."
+ },
+ {
+  "from": "guardians",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "Thanos, Gamora, Nebula and the Stones are all set up here."
+ },
+ {
+  "from": "gotg-2",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "The Guardians' dynamic and Gamora's relationship with Thanos."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "Vision and the Mind Stone."
+ },
+ {
+  "from": "ragnarok",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "Opens on the exact ship Ragnarok ended on."
+ },
+ {
+  "from": "civil-war",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "The Avengers are fugitives and not speaking to each other."
+ },
+ {
+  "from": "doctor-strange",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "The Time Stone and the sanctums."
+ },
+ {
+  "from": "homecoming",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "Peter's relationship with Tony is the emotional core of the ending."
+ },
+ {
+  "from": "black-panther",
+  "to": "infinity-war",
+  "kind": "essential",
+  "reason": "The third act is Wakanda."
+ },
+ {
+  "from": "ant-man",
+  "to": "ant-man-wasp",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "civil-war",
+  "to": "ant-man-wasp",
+  "kind": "essential",
+  "reason": "Scott is under house arrest for it."
+ },
+ {
+  "from": "infinity-war",
+  "to": "ant-man-wasp",
+  "kind": "recommended",
+  "reason": "The post-credits scene only lands if you know what just happened."
+ },
+ {
+  "from": "first-avenger",
+  "to": "captain-marvel",
+  "kind": "recommended",
+  "reason": "The Tesseract's history ties the two together."
+ },
+ {
+  "from": "infinity-war",
+  "to": "captain-marvel",
+  "kind": "recommended",
+  "reason": "It exists to answer the pager in that post-credits scene."
+ },
+ {
+  "from": "infinity-war",
+  "to": "endgame",
+  "kind": "essential",
+  "reason": "Part two of the same film."
+ },
+ {
+  "from": "ant-man-wasp",
+  "to": "endgame",
+  "kind": "essential",
+  "reason": "The Quantum Realm is the mechanism the plot runs on."
+ },
+ {
+  "from": "captain-marvel",
+  "to": "endgame",
+  "kind": "essential",
+  "reason": "Carol arrives in act one with no other introduction."
+ },
+ {
+  "from": "endgame",
+  "to": "far-from-home",
+  "kind": "essential",
+  "reason": "The blip and Tony's death are the premise."
+ },
+ {
+  "from": "homecoming",
+  "to": "far-from-home",
+  "kind": "essential",
+  "reason": "Same cast, same school, same mentor shadow."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "wandavision",
+  "kind": "essential",
+  "reason": "Wanda and Vision's relationship starts here."
+ },
+ {
+  "from": "infinity-war",
+  "to": "wandavision",
+  "kind": "essential",
+  "reason": "She is grieving the death you watched her cause."
+ },
+ {
+  "from": "endgame",
+  "to": "wandavision",
+  "kind": "essential",
+  "reason": "Set in the immediate post-blip world."
+ },
+ {
+  "from": "captain-marvel",
+  "to": "wandavision",
+  "kind": "recommended",
+  "reason": "Monica Rambeau's mother, and the S.A.B.E.R. connection."
+ },
+ {
+  "from": "winter-soldier",
+  "to": "falcon-winter-soldier",
+  "kind": "essential",
+  "reason": "Sam and Bucky's entire dynamic."
+ },
+ {
+  "from": "civil-war",
+  "to": "falcon-winter-soldier",
+  "kind": "essential",
+  "reason": "Zemo returns, and the Accords' aftermath is the politics."
+ },
+ {
+  "from": "endgame",
+  "to": "falcon-winter-soldier",
+  "kind": "essential",
+  "reason": "It opens on the shield Steve handed over."
+ },
+ {
+  "from": "black-panther",
+  "to": "falcon-winter-soldier",
+  "kind": "recommended",
+  "reason": "The Dora Milaje turn up with a claim on Zemo."
+ },
+ {
+  "from": "avengers",
+  "to": "loki-s1",
+  "kind": "essential",
+  "reason": "This Loki is grabbed mid-escape from the 2012 battle."
+ },
+ {
+  "from": "endgame",
+  "to": "loki-s1",
+  "kind": "essential",
+  "reason": "The time heist is the branch that creates him."
+ },
+ {
+  "from": "thor-dark-world",
+  "to": "loki-s1",
+  "kind": "recommended",
+  "reason": "Loki's grief over Frigga is used as a weapon against him."
+ },
+ {
+  "from": "civil-war",
+  "to": "black-widow",
+  "kind": "essential",
+  "reason": "Set in the gap right after the airport fight."
+ },
+ {
+  "from": "iron-man-2",
+  "to": "black-widow",
+  "kind": "recommended",
+  "reason": "Her cover identity and Dreykov's name go back this far."
+ },
+ {
+  "from": "avengers",
+  "to": "black-widow",
+  "kind": "recommended",
+  "reason": "Budapest, finally explained."
+ },
+ {
+  "from": "first-avenger",
+  "to": "what-if-s1",
+  "kind": "essential",
+  "reason": "Episode one is this film with Peggy in the serum chair."
+ },
+ {
+  "from": "doctor-strange",
+  "to": "what-if-s1",
+  "kind": "essential",
+  "reason": "Strange Supreme's episode assumes the original beat for beat."
+ },
+ {
+  "from": "endgame",
+  "to": "what-if-s1",
+  "kind": "essential",
+  "reason": "Nearly every episode spoils an Infinity Saga ending."
+ },
+ {
+  "from": "guardians",
+  "to": "what-if-s1",
+  "kind": "recommended",
+  "reason": "Two episodes remix the Guardians' line-up."
+ },
+ {
+  "from": "iron-man-3",
+  "to": "shang-chi",
+  "kind": "essential",
+  "reason": "The Trevor Slattery joke is a direct sequel to that twist."
+ },
+ {
+  "from": "incredible-hulk",
+  "to": "shang-chi",
+  "kind": "recommended",
+  "reason": "Abomination shows up in the cage fight."
+ },
+ {
+  "from": "endgame",
+  "to": "shang-chi",
+  "kind": "recommended",
+  "reason": "Post-blip setting, and Banner and Carol appear in the stinger."
+ },
+ {
+  "from": "endgame",
+  "to": "eternals",
+  "kind": "recommended",
+  "reason": "The blip is a plot device; otherwise this is a clean entry point."
+ },
+ {
+  "from": "far-from-home",
+  "to": "no-way-home",
+  "kind": "essential",
+  "reason": "It starts on the exact frame the last one ended on."
+ },
+ {
+  "from": "doctor-strange",
+  "to": "no-way-home",
+  "kind": "essential",
+  "reason": "Strange's spell is the inciting incident."
+ },
+ {
+  "from": "endgame",
+  "to": "hawkeye",
+  "kind": "essential",
+  "reason": "Ronin, and Natasha's death, are what Clint is carrying."
+ },
+ {
+  "from": "black-widow",
+  "to": "hawkeye",
+  "kind": "essential",
+  "reason": "Yelena is here for revenge because of that post-credits scene."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "hawkeye",
+  "kind": "recommended",
+  "reason": "Clint's family is the reason he wants to go home."
+ },
+ {
+  "from": "wandavision",
+  "to": "multiverse-of-madness",
+  "kind": "essential",
+  "reason": "Wanda's villain turn happens off-screen, in the show."
+ },
+ {
+  "from": "doctor-strange",
+  "to": "multiverse-of-madness",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "no-way-home",
+  "to": "multiverse-of-madness",
+  "kind": "essential",
+  "reason": "Picks up the multiversal damage from that spell."
+ },
+ {
+  "from": "loki-s1",
+  "to": "multiverse-of-madness",
+  "kind": "recommended",
+  "reason": "Establishes how branching timelines work."
+ },
+ {
+  "from": "what-if-s1",
+  "to": "multiverse-of-madness",
+  "kind": "optional",
+  "reason": "Sinister Strange and the Illuminati read better with it."
+ },
+ {
+  "from": "captain-marvel",
+  "to": "ms-marvel",
+  "kind": "essential",
+  "reason": "Kamala's whole personality is Carol fandom."
+ },
+ {
+  "from": "ragnarok",
+  "to": "love-and-thunder",
+  "kind": "essential",
+  "reason": "Same director, same Thor, Korg and Valkyrie carry over."
+ },
+ {
+  "from": "thor-dark-world",
+  "to": "love-and-thunder",
+  "kind": "essential",
+  "reason": "Jane's return only means something if you saw her leave."
+ },
+ {
+  "from": "endgame",
+  "to": "love-and-thunder",
+  "kind": "essential",
+  "reason": "Thor is travelling with the Guardians when it opens."
+ },
+ {
+  "from": "incredible-hulk",
+  "to": "she-hulk",
+  "kind": "essential",
+  "reason": "Blonsky's parole hearing is the B-plot."
+ },
+ {
+  "from": "endgame",
+  "to": "she-hulk",
+  "kind": "essential",
+  "reason": "Smart Hulk is Jen's mentor and needs no re-explaining."
+ },
+ {
+  "from": "shang-chi",
+  "to": "she-hulk",
+  "kind": "recommended",
+  "reason": "Wong and Abomination's fight-club arrangement pays off."
+ },
+ {
+  "from": "black-panther",
+  "to": "wakanda-forever",
+  "kind": "essential",
+  "reason": "Direct sequel and a real-world eulogy."
+ },
+ {
+  "from": "endgame",
+  "to": "wakanda-forever",
+  "kind": "recommended",
+  "reason": "Post-blip geopolitics, and Wakanda's exposure."
+ },
+ {
+  "from": "falcon-winter-soldier",
+  "to": "wakanda-forever",
+  "kind": "optional",
+  "reason": "Ayo and the Dora Milaje thread continues."
+ },
+ {
+  "from": "gotg-2",
+  "to": "gotg-holiday",
+  "kind": "essential",
+  "reason": "Mantis's parentage is the joke."
+ },
+ {
+  "from": "endgame",
+  "to": "gotg-holiday",
+  "kind": "recommended",
+  "reason": "Explains why they own Knowhere and Quill is grieving."
+ },
+ {
+  "from": "ant-man-wasp",
+  "to": "quantumania",
+  "kind": "essential",
+  "reason": "Janet's thirty years in the Quantum Realm is the hidden backstory."
+ },
+ {
+  "from": "loki-s1",
+  "to": "quantumania",
+  "kind": "essential",
+  "reason": "He Who Remains explains who Kang is before the film assumes it."
+ },
+ {
+  "from": "endgame",
+  "to": "quantumania",
+  "kind": "essential",
+  "reason": "Cassie is a teenager because of the blip, and Scott is famous for it."
+ },
+ {
+  "from": "gotg-2",
+  "to": "gotg-3",
+  "kind": "essential",
+  "reason": "Ego, Yondu and Rocket's damage all feed the finale."
+ },
+ {
+  "from": "endgame",
+  "to": "gotg-3",
+  "kind": "essential",
+  "reason": "This Gamora is the 2014 variant who never knew them."
+ },
+ {
+  "from": "gotg-holiday",
+  "to": "gotg-3",
+  "kind": "recommended",
+  "reason": "Sets the crew's status quo on Knowhere."
+ },
+ {
+  "from": "captain-marvel",
+  "to": "secret-invasion",
+  "kind": "essential",
+  "reason": "Talos and the Skrull refugee deal are the premise."
+ },
+ {
+  "from": "far-from-home",
+  "to": "secret-invasion",
+  "kind": "essential",
+  "reason": "Fury has been off-world and impersonated since."
+ },
+ {
+  "from": "loki-s1",
+  "to": "loki-s2",
+  "kind": "essential",
+  "reason": "Direct continuation, mid-scene."
+ },
+ {
+  "from": "quantumania",
+  "to": "loki-s2",
+  "kind": "recommended",
+  "reason": "The Kang variants land harder afterwards."
+ },
+ {
+  "from": "captain-marvel",
+  "to": "the-marvels",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "ms-marvel",
+  "to": "the-marvels",
+  "kind": "essential",
+  "reason": "Kamala's finale is act one of this film."
+ },
+ {
+  "from": "wandavision",
+  "to": "the-marvels",
+  "kind": "essential",
+  "reason": "Monica's powers come from the hex."
+ },
+ {
+  "from": "secret-invasion",
+  "to": "the-marvels",
+  "kind": "recommended",
+  "reason": "Fury's S.A.B.E.R. situation carries over."
+ },
+ {
+  "from": "hawkeye",
+  "to": "echo",
+  "kind": "essential",
+  "reason": "Maya's uncle, and the shooting that ends the show."
+ },
+ {
+  "from": "hawkeye",
+  "to": "daredevil-born-again",
+  "kind": "essential",
+  "reason": "Fisk's political turn starts there."
+ },
+ {
+  "from": "echo",
+  "to": "daredevil-born-again",
+  "kind": "essential",
+  "reason": "Directly continues Fisk's fate."
+ },
+ {
+  "from": "she-hulk",
+  "to": "daredevil-born-again",
+  "kind": "recommended",
+  "reason": "Matt's MCU tone is calibrated there."
+ },
+ {
+  "from": "no-way-home",
+  "to": "daredevil-born-again",
+  "kind": "optional",
+  "reason": "Matt's cameo as Peter's lawyer."
+ },
+ {
+  "from": "wandavision",
+  "to": "agatha-all-along",
+  "kind": "essential",
+  "reason": "Agatha is exactly where the show left her."
+ },
+ {
+  "from": "multiverse-of-madness",
+  "to": "agatha-all-along",
+  "kind": "recommended",
+  "reason": "The Darkhold's fate and Wanda's status."
+ },
+ {
+  "from": "falcon-winter-soldier",
+  "to": "brave-new-world",
+  "kind": "essential",
+  "reason": "Sam accepting the shield is the prerequisite."
+ },
+ {
+  "from": "incredible-hulk",
+  "to": "brave-new-world",
+  "kind": "essential",
+  "reason": "Ross, Sterns and sixteen years of dangling threads."
+ },
+ {
+  "from": "eternals",
+  "to": "brave-new-world",
+  "kind": "essential",
+  "reason": "The Celestial in the ocean is the geopolitical prize."
+ },
+ {
+  "from": "secret-invasion",
+  "to": "brave-new-world",
+  "kind": "recommended",
+  "reason": "Ross's presidency and Skrull paranoia."
+ },
+ {
+  "from": "black-widow",
+  "to": "thunderbolts",
+  "kind": "essential",
+  "reason": "Yelena and Alexei's family dynamic."
+ },
+ {
+  "from": "falcon-winter-soldier",
+  "to": "thunderbolts",
+  "kind": "essential",
+  "reason": "John Walker and Val's recruitment pitch."
+ },
+ {
+  "from": "ant-man-wasp",
+  "to": "thunderbolts",
+  "kind": "essential",
+  "reason": "Ghost has no other introduction."
+ },
+ {
+  "from": "hawkeye",
+  "to": "thunderbolts",
+  "kind": "recommended",
+  "reason": "Yelena's post-revenge state of mind."
+ },
+ {
+  "from": "wakanda-forever",
+  "to": "ironheart",
+  "kind": "essential",
+  "reason": "Riri's suit and her fallout with Wakanda."
+ },
+ {
+  "from": "fantastic-four-first-steps",
+  "to": "avengers-doomsday",
+  "kind": "essential",
+  "reason": "Doom's arrival and the FF's Earth."
+ },
+ {
+  "from": "thunderbolts",
+  "to": "avengers-doomsday",
+  "kind": "essential",
+  "reason": "The New Avengers roster comes out of it."
+ },
+ {
+  "from": "brave-new-world",
+  "to": "avengers-doomsday",
+  "kind": "essential",
+  "reason": "Sam's Avengers are the ones who answer the call."
+ },
+ {
+  "from": "loki-s2",
+  "to": "avengers-doomsday",
+  "kind": "essential",
+  "reason": "The multiverse's rules and Loki's new job."
+ },
+ {
+  "from": "deadpool-wolverine",
+  "to": "avengers-doomsday",
+  "kind": "recommended",
+  "reason": "Establishes how Fox's universes reach the MCU."
+ },
+ {
+  "from": "avengers-doomsday",
+  "to": "avengers-secret-wars",
+  "kind": "essential",
+  "reason": "Part two."
+ },
+ {
+  "from": "x-men",
+  "to": "x2",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "x2",
+  "to": "last-stand",
+  "kind": "essential",
+  "reason": "Jean's death at Alkali Lake is the whole premise."
+ },
+ {
+  "from": "x-men",
+  "to": "origins-wolverine",
+  "kind": "optional",
+  "reason": "A prequel: it explains the dog tags, nothing else."
+ },
+ {
+  "from": "last-stand",
+  "to": "the-wolverine",
+  "kind": "essential",
+  "reason": "Logan is in exile because of what he had to do to Jean."
+ },
+ {
+  "from": "last-stand",
+  "to": "days-of-future-past",
+  "kind": "essential",
+  "reason": "The dystopia is the endpoint of this timeline."
+ },
+ {
+  "from": "the-wolverine",
+  "to": "days-of-future-past",
+  "kind": "essential",
+  "reason": "Its post-credits scene is this film's opening pitch."
+ },
+ {
+  "from": "x-men",
+  "to": "logan",
+  "kind": "recommended",
+  "reason": "Seventeen years of Logan and Charles is what the film is grieving."
+ },
+ {
+  "from": "the-wolverine",
+  "to": "logan",
+  "kind": "recommended",
+  "reason": "Continues Logan's late-period mortality arc."
+ },
+ {
+  "from": "days-of-future-past",
+  "to": "logan",
+  "kind": "optional",
+  "reason": "Loosely follows the reset timeline; treat it as its own thing."
+ },
+ {
+  "from": "x-men",
+  "to": "first-class",
+  "kind": "optional",
+  "reason": "Charles and Erik's friendship reads better if you know the ending."
+ },
+ {
+  "from": "first-class",
+  "to": "days-of-future-past",
+  "kind": "essential",
+  "reason": "The 1973 half is a direct sequel to it."
+ },
+ {
+  "from": "first-class",
+  "to": "apocalypse",
+  "kind": "essential",
+  "reason": "Third film for this cast."
+ },
+ {
+  "from": "days-of-future-past",
+  "to": "apocalypse",
+  "kind": "essential",
+  "reason": "The timeline was rewritten at the end of it."
+ },
+ {
+  "from": "apocalypse",
+  "to": "dark-phoenix",
+  "kind": "essential",
+  "reason": "Same team, formed there."
+ },
+ {
+  "from": "apocalypse",
+  "to": "new-mutants",
+  "kind": "optional",
+  "reason": "Shares a universe and essentially nothing else."
+ },
+ {
+  "from": "origins-wolverine",
+  "to": "deadpool",
+  "kind": "optional",
+  "reason": "The running joke about 'the mouth' needs the original crime."
+ },
+ {
+  "from": "x-men",
+  "to": "deadpool",
+  "kind": "optional",
+  "reason": "The X-Mansion gags assume you know the franchise."
+ },
+ {
+  "from": "deadpool",
+  "to": "deadpool-2",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "fantastic-four-2005",
+  "to": "rise-silver-surfer",
+  "kind": "essential",
+  "reason": "Direct sequel."
+ },
+ {
+  "from": "daredevil-2003",
+  "to": "elektra-2005",
+  "kind": "essential",
+  "reason": "Spin-off; her resurrection is the hand-off."
+ },
+ {
+  "from": "deadpool-2",
+  "to": "deadpool-wolverine",
+  "kind": "essential",
+  "reason": "The time device Wade kept and the X-Force fallout are the setup."
+ },
+ {
+  "from": "logan",
+  "to": "deadpool-wolverine",
+  "kind": "essential",
+  "reason": "The entire premise is that this Wolverine is dead."
+ },
+ {
+  "from": "loki-s1",
+  "to": "deadpool-wolverine",
+  "kind": "essential",
+  "reason": "The TVA, pruning and the Void are load-bearing."
+ },
+ {
+  "from": "days-of-future-past",
+  "to": "deadpool-wolverine",
+  "kind": "recommended",
+  "reason": "Most of the cameo roster is drawn from this era."
+ },
+ {
+  "from": "fantastic-four-2005",
+  "to": "deadpool-wolverine",
+  "kind": "optional",
+  "reason": "One cameo is funnier if you remember who used to play Johnny Storm."
+ },
+ {
+  "from": "endgame",
+  "to": "deadpool-wolverine",
+  "kind": "recommended",
+  "reason": "Wade's opening assumes the MCU's post-Endgame status quo."
+ },
+ {
+  "from": "what-if-s1",
+  "to": "what-if-s2",
+  "kind": "essential",
+  "reason": "Same anthology, and the Watcher's arc runs straight on from the finale."
+ },
+ {
+  "from": "what-if-s2",
+  "to": "what-if-s3",
+  "kind": "essential",
+  "reason": "Direct continuation, down to the returning variants."
+ },
+ {
+  "from": "what-if-s1",
+  "to": "marvel-zombies",
+  "kind": "essential",
+  "reason": "It picks up five years after the 'What If… Zombies?!' episode, and that one episode is the whole premise."
+ },
+ {
+  "from": "black-panther",
+  "to": "eyes-of-wakanda",
+  "kind": "recommended",
+  "reason": "Wakanda's isolationism and the Panther mantle are the subject."
+ },
+ {
+  "from": "iron-man-3",
+  "to": "wonder-man",
+  "kind": "essential",
+  "reason": "Trevor Slattery only makes sense if you know the Mandarin twist."
+ },
+ {
+  "from": "shang-chi",
+  "to": "wonder-man",
+  "kind": "recommended",
+  "reason": "Where Slattery has been since, and who let him out."
+ },
+ {
+  "from": "daredevil-born-again",
+  "to": "born-again-s2",
+  "kind": "essential",
+  "reason": "Direct continuation."
+ },
+ {
+  "from": "born-again-s2",
+  "to": "born-again-s3",
+  "kind": "essential",
+  "reason": "Direct continuation."
+ },
+ {
+  "from": "daredevil-born-again",
+  "to": "punisher-one-last-kill",
+  "kind": "essential",
+  "reason": "Frank's arc in that season is the setup."
+ },
+ {
+  "from": "no-way-home",
+  "to": "brand-new-day",
+  "kind": "essential",
+  "reason": "Peter has been erased from everyone's memory. That is the starting position."
+ },
+ {
+  "from": "daredevil-born-again",
+  "to": "brand-new-day",
+  "kind": "recommended",
+  "reason": "This is the Frank Castle from that show, not a fresh one."
+ },
+ {
+  "from": "thunderbolts",
+  "to": "brand-new-day",
+  "kind": "recommended",
+  "reason": "Yelena arrives in her New Avengers capacity."
+ },
+ {
+  "from": "wandavision",
+  "to": "visionquest",
+  "kind": "essential",
+  "reason": "White Vision was created and flew off in that finale."
+ },
+ {
+  "from": "age-of-ultron",
+  "to": "visionquest",
+  "kind": "essential",
+  "reason": "Ultron is back, and it is the film that built the body."
+ },
+ {
+  "from": "agatha-all-along",
+  "to": "visionquest",
+  "kind": "recommended",
+  "reason": "Closes the trilogy those two shows started."
+ },
+ {
+  "from": "spider-man-2002",
+  "to": "spider-man-2",
+  "kind": "essential",
+  "reason": "Norman's death and Harry's grudge are the whole engine of the sequel."
+ },
+ {
+  "from": "spider-man-2",
+  "to": "spider-man-3",
+  "kind": "essential",
+  "reason": "Picks up on Harry's revenge and Peter and MJ's mess directly."
+ },
+ {
+  "from": "amazing-spider-man",
+  "to": "amazing-spider-man-2",
+  "kind": "essential",
+  "reason": "Peter's promise to Captain Stacy is the thing he keeps breaking."
+ },
+ {
+  "from": "venom",
+  "to": "venom-carnage",
+  "kind": "essential",
+  "reason": "Eddie and the symbiote's arrangement carries straight over."
+ },
+ {
+  "from": "venom-carnage",
+  "to": "venom-last-dance",
+  "kind": "essential",
+  "reason": "The trilogy closes on the thread the second film opened."
+ },
+ {
+  "from": "into-spider-verse",
+  "to": "across-spider-verse",
+  "kind": "essential",
+  "reason": "Miles, Gwen and the goober: the sequel starts mid-conversation."
+ },
+ {
+  "from": "spider-man-2002",
+  "to": "no-way-home",
+  "kind": "recommended",
+  "reason": "Norman Osborn arrives mid-sentence from this film's ending."
+ },
+ {
+  "from": "spider-man-2",
+  "to": "no-way-home",
+  "kind": "recommended",
+  "reason": "Otto turns up still fused to the arms, still mid-redemption."
+ },
+ {
+  "from": "spider-man-3",
+  "to": "no-way-home",
+  "kind": "optional",
+  "reason": "Sandman is here, and the film assumes you remember whose father he is."
+ },
+ {
+  "from": "amazing-spider-man",
+  "to": "no-way-home",
+  "kind": "recommended",
+  "reason": "Connors returns, and so does the Peter who failed to save him."
+ },
+ {
+  "from": "amazing-spider-man-2",
+  "to": "no-way-home",
+  "kind": "essential",
+  "reason": "Gwen's fall is the wound the entire Garfield subplot is built on."
+ },
+ {
+  "from": "venom-carnage",
+  "to": "no-way-home",
+  "kind": "optional",
+  "reason": "Its stinger drops Eddie into the MCU; the post-credits scene sends him back."
+ },
+ {
+  "from": "no-way-home",
+  "to": "venom-last-dance",
+  "kind": "recommended",
+  "reason": "Eddie comes home from the MCU carrying what the spell left behind."
+ },
+ {
+  "from": "blade",
+  "to": "blade-2",
+  "kind": "essential",
+  "reason": "Direct sequel, and it opens on what happened to Whistler."
+ },
+ {
+  "from": "blade-2",
+  "to": "blade-trinity",
+  "kind": "recommended",
+  "reason": "Same Blade, and the hunt has escalated; Trinity assumes the run."
+ },
+ {
+  "from": "ghost-rider-2007",
+  "to": "spirit-of-vengeance",
+  "kind": "recommended",
+  "reason": "Same Blaze and the same bargain, but told again from scratch — you can start here and lose only the origin."
+ },
+ {
+  "from": "avengers",
+  "to": "agents-of-shield-s1",
+  "kind": "essential",
+  "reason": "The show exists because of the Battle of New York, and because Coulson died in it."
+ },
+ {
+  "from": "agents-of-shield-s1",
+  "to": "agents-of-shield-s2",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "agents-of-shield-s2",
+  "to": "agents-of-shield-s3",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "agents-of-shield-s3",
+  "to": "agents-of-shield-s4",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "agents-of-shield-s4",
+  "to": "agents-of-shield-s5",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "agents-of-shield-s5",
+  "to": "agents-of-shield-s6",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "agents-of-shield-s6",
+  "to": "agents-of-shield-s7",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "winter-soldier",
+  "to": "agents-of-shield-s2",
+  "kind": "essential",
+  "reason": "S.H.I.E.L.D. falls in the film, and everything the show does afterwards is rebuilt out of the wreckage."
+ },
+ {
+  "from": "first-avenger",
+  "to": "agent-carter-s1",
+  "kind": "essential",
+  "reason": "Peggy's grief for Steve is the engine of the whole thing."
+ },
+ {
+  "from": "agent-carter-s1",
+  "to": "agent-carter-s2",
+  "kind": "essential",
+  "reason": "Direct continuation."
+ },
+ {
+  "from": "runaways-s1",
+  "to": "runaways-s2",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "runaways-s2",
+  "to": "runaways-s3",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "cloak-dagger-s1",
+  "to": "cloak-dagger-s2",
+  "kind": "essential",
+  "reason": "Serialised straight through."
+ },
+ {
+  "from": "cloak-dagger-s2",
+  "to": "runaways-s3",
+  "kind": "recommended",
+  "reason": "Tyrone and Tandy cross over into the final season."
+ },
+ {
+  "from": "avengers",
+  "to": "daredevil-nf-s1",
+  "kind": "recommended",
+  "reason": "Hell's Kitchen is being rebuilt after the Battle of New York, which the show only ever calls 'the incident'."
+ },
+ {
+  "from": "daredevil-nf-s1",
+  "to": "daredevil-nf-s2",
+  "kind": "essential",
+  "reason": "Direct continuation, Fisk and all."
+ },
+ {
+  "from": "daredevil-nf-s2",
+  "to": "daredevil-nf-s3",
+  "kind": "essential",
+  "reason": "Elektra and the Hand pay off here."
+ },
+ {
+  "from": "jessica-jones-s1",
+  "to": "jessica-jones-s2",
+  "kind": "essential",
+  "reason": "Direct continuation; the second season is about what the first cost her."
+ },
+ {
+  "from": "jessica-jones-s2",
+  "to": "jessica-jones-s3",
+  "kind": "essential",
+  "reason": "Trish's arc runs straight from it."
+ },
+ {
+  "from": "luke-cage-s1",
+  "to": "luke-cage-s2",
+  "kind": "essential",
+  "reason": "Mariah and Shades carry over."
+ },
+ {
+  "from": "iron-fist-s1",
+  "to": "iron-fist-s2",
+  "kind": "essential",
+  "reason": "Direct continuation."
+ },
+ {
+  "from": "jessica-jones-s1",
+  "to": "luke-cage-s1",
+  "kind": "recommended",
+  "reason": "Luke is introduced in Jessica's first season, and he arrives in his own carrying what happened to his wife."
+ },
+ {
+  "from": "daredevil-nf-s2",
+  "to": "punisher-nf-s1",
+  "kind": "essential",
+  "reason": "Frank's whole arc starts there; the series takes it as read."
+ },
+ {
+  "from": "punisher-nf-s1",
+  "to": "punisher-nf-s2",
+  "kind": "essential",
+  "reason": "Direct continuation, Russo included."
+ },
+ {
+  "from": "daredevil-nf-s2",
+  "to": "defenders",
+  "kind": "essential",
+  "reason": "Eight episodes to put four leads in a room; it explains none of them."
+ },
+ {
+  "from": "jessica-jones-s1",
+  "to": "defenders",
+  "kind": "essential",
+  "reason": "Eight episodes to put four leads in a room; it explains none of them."
+ },
+ {
+  "from": "luke-cage-s1",
+  "to": "defenders",
+  "kind": "essential",
+  "reason": "Eight episodes to put four leads in a room; it explains none of them."
+ },
+ {
+  "from": "iron-fist-s1",
+  "to": "defenders",
+  "kind": "essential",
+  "reason": "Eight episodes to put four leads in a room; it explains none of them."
+ },
+ {
+  "from": "defenders",
+  "to": "daredevil-nf-s3",
+  "kind": "essential",
+  "reason": "Season three opens on where The Defenders left Matt."
+ },
+ {
+  "from": "defenders",
+  "to": "iron-fist-s2",
+  "kind": "essential",
+  "reason": "Danny takes on Matt's corner of the city afterwards."
+ },
+ {
+  "from": "defenders",
+  "to": "luke-cage-s2",
+  "kind": "recommended",
+  "reason": "Luke comes back to Harlem off the back of it."
+ },
+ {
+  "from": "defenders",
+  "to": "jessica-jones-s2",
+  "kind": "recommended",
+  "reason": "Picks Jessica up shortly after."
+ },
+ {
+  "from": "daredevil-nf-s3",
+  "to": "daredevil-born-again",
+  "kind": "essential",
+  "reason": "Born Again is a direct continuation: Matt, Fisk, Karen and Foggy all arrive with that history behind them."
+ },
+ {
+  "from": "punisher-nf-s2",
+  "to": "punisher-one-last-kill",
+  "kind": "essential",
+  "reason": "The same Frank, picked up after the Netflix run."
+ }
+]

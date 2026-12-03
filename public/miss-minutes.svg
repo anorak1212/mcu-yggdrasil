@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Miss Minutes">
+  <defs>
+    <radialGradient id="mm-face" cx="36%" cy="26%" r="82%">
+      <stop offset="0" stop-color="#ffe3a6" />
+      <stop offset="42%" stop-color="#f9a93c" />
+      <stop offset="78%" stop-color="#e2771b" />
+      <stop offset="100%" stop-color="#a94f10" />
+    </radialGradient>
+    <linearGradient id="mm-rim" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#fff3d2" />
+      <stop offset="45%" stop-color="#f6c265" />
+      <stop offset="100%" stop-color="#8f4a11" />
+    </linearGradient>
+    <radialGradient id="mm-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#ffb24a" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ffb24a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="31" fill="url(#mm-glow)" />
+  <circle cx="32" cy="32" r="28.5" fill="url(#mm-rim)" />
+  <circle cx="32" cy="32" r="25.2" fill="url(#mm-face)" />
+  <circle cx="32" cy="32" r="21.4" fill="none" stroke="#7d3f0c" stroke-opacity="0.22" stroke-width="1.1" />
+
+  <!-- manecillas de la AVT: subordinadas al rostro -->
+  <g stroke="#4a2306" stroke-opacity="0.42" stroke-width="2.1" stroke-linecap="round">
+    <path d="M32 32V15.6" />
+    <path d="M32 32 21.8 22.6" />
+  </g>
+  <circle cx="32" cy="32" r="2.1" fill="#4a2306" fill-opacity="0.5" />
+
+  <!-- ojos -->
+  <ellipse cx="23.6" cy="29.4" rx="3.3" ry="4.5" fill="#3a1c06" />
+  <ellipse cx="40.4" cy="29.4" rx="3.3" ry="4.5" fill="#3a1c06" />
+  <circle cx="24.8" cy="27.9" r="1" fill="#fff6e2" />
+  <circle cx="41.6" cy="27.9" r="1" fill="#fff6e2" />
+
+  <!-- sonrisa -->
+  <path
+    d="M23.4 38.6c2.5 3.4 5.5 5.1 8.6 5.1s6.1-1.7 8.6-5.1"
+    fill="none"
+    stroke="#3a1c06"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+</svg>
