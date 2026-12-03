@@ -26,6 +26,7 @@ interface Props {
   tear: boolean;
   reduced: boolean;
   doom?: boolean;
+  paused?: boolean;
   onFocus: (key: EmblemKey) => void;
 }
 
@@ -374,7 +375,7 @@ function YggdrasilTree({ reduced }: { reduced: boolean }) {
           <spriteMaterial map={glowTexture(rgb as string)} transparent opacity={0.55} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} />
         </sprite>
       ))}
-      <Sparkles count={110} scale={[7.5, 6.5, 5]} position={[0, 0.6, 0]} size={2.6} speed={0.25} color="#a7f3d0" opacity={0.6} />
+      <Sparkles count={50} scale={[7.5, 6.5, 5]} position={[0, 0.6, 0]} size={2.6} speed={0.25} color="#a7f3d0" opacity={0.6} />
     </group>
   );
 }
@@ -613,12 +614,13 @@ function CameraRig({ mode, focus, reduced, doom }: { mode: Mode; focus: EmblemKe
 
 /* ------------------------------------------------------------- escena */
 
-export default function CosmicScene({ mode, focus, progress, tear, reduced, doom = false, onFocus }: Props) {
+export default function CosmicScene({ mode, focus, progress, tear, reduced, doom = false, paused = false, onFocus }: Props) {
   return (
     <Canvas
-      dpr={[1, 1.75]}
+      frameloop={paused ? "never" : "always"}
+      dpr={[1, 1.25]}
       camera={{ fov: 48, near: 0.1, far: 120, position: CAMERA_TREE.position }}
-      gl={{ antialias: true, powerPreference: "high-performance", alpha: false }}
+      gl={{ antialias: false, powerPreference: "high-performance", alpha: false }}
       onCreated={({ gl }) => {
         gl.setClearColor("#02040a");
       }}
@@ -628,7 +630,7 @@ export default function CosmicScene({ mode, focus, progress, tear, reduced, doom
 
       <Nebulae reduced={reduced} />
       <StarField reduced={reduced} />
-      <Sparkles count={140} scale={[30, 16, 18]} position={[0, 0, -6]} size={1.8} speed={0.2} color="#dbeafe" opacity={0.4} />
+      <Sparkles count={60} scale={[30, 16, 18]} position={[0, 0, -6]} size={1.8} speed={0.2} color="#dbeafe" opacity={0.4} />
 
       {mode === "line" ? <SacredBeam progress={progress} tear={tear} reduced={reduced} /> : null}
       {mode === "tree" ? <YggdrasilScene focus={focus} onFocus={onFocus} reduced={reduced} /> : null}

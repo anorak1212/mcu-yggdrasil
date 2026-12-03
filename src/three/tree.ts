@@ -21,6 +21,7 @@ interface Spec {
   pts: THREE.Vector3[];
   radius: number;
   tone: Tone;
+  fade?: boolean;
 }
 
 const rng = (seed: number) => {
@@ -33,6 +34,23 @@ const rng = (seed: number) => {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 };
+
+function taper(geo: THREE.TubeGeometry, curve: THREE.Curve<THREE.Vector3>, tubular: number, radial: number, fade: boolean) {
+  const pos = geo.attributes.position;
+  const c = new THREE.Vector3();
+  const v = new THREE.Vector3();
+  for (let i = 0; i < pos.count; i += 1) {
+    const seg = Math.min(tubular, Math.floor(i / (radial + 1)));
+    const u = seg / tubular;
+    curve.getPointAt(u, c);
+    v.fromBufferAttribute(pos, i);
+    const k = fade ? 1 - 0.93 * Math.pow(u, 1.25) : 1;
+    v.sub(c).multiplyScalar(k).add(c);
+    pos.setXYZ(i, v.x, v.y, v.z);
+  }
+  geo.computeVertexNormals();
+  return geo;
+}
 
 export function buildTreeGeometry(): TreeGeometry {
   const rand = rng(0x5eed1a);
@@ -73,6 +91,7 @@ export function buildTreeGeometry(): TreeGeometry {
     specs.push({
       pts,
       radius: strand % 4 === 0 ? 0.075 : 0.062,
+      fade: false,
       tone: strand % 4 === 0 ? "gold" : strand % 2 === 0 ? "emerald" : "mint",
     });
   }
@@ -92,7 +111,10 @@ export function buildTreeGeometry(): TreeGeometry {
 
     for (let s = 0; s < steps; s += 1) {
       dir.x += (rand() - 0.5) * 0.18;
-      dir.y += (rand() - 0.5) * 0.1 + 0.025;
+      dir.y += (rand() - 0.5) * 0.12 + 0.02 - depth * 0.02 - (cursor.y > 3.7 ? 0.32 : 0);
+      const reach = Math.hypot(cursor.x, cursor.z) + 0.3;
+      dir.x += (cursor.x / reach) * 0.035 * depth;
+      dir.z += (cursor.z / reach) * 0.035 * depth;
       dir.z += (rand() - 0.5) * 0.18;
       dir.normalize();
       cursor.addScaledVector(dir, length / steps);
@@ -118,18 +140,21 @@ export function buildTreeGeometry(): TreeGeometry {
     if (depth >= 5) return;
     const kids = depth === 1 ? 3 : 2;
     for (let k = 0; k < kids; k += 1) {
-      const yaw = (k - (kids - 1) / 2) * 0.78 + (rand() - 0.5) * 0.5;
+      const yaw = (k - (kids - 1) / 2) * 0.95 + (rand() - 0.5) * 0.6;
       const next = dir.clone().applyAxisAngle(up, yaw);
-      next.y += 0.3;
+      next.y += (rand() - 0.45) * 0.3;
       grow(cursor.clone(), next, length * (0.66 + rand() * 0.16), radius * 0.62, depth + 1);
     }
   };
 
-  for (let i = 0; i < 11; i += 1) {
-    const angle = (i / 11) * Math.PI * 2 + 0.35;
-    const start = new THREE.Vector3(Math.cos(angle) * 0.16, 0.42 + rand() * 0.32, Math.sin(angle) * 0.16);
-    const direction = new THREE.Vector3(Math.cos(angle) * 1.05, 1.2, Math.sin(angle) * 1.05);
-    grow(start, direction, 1.35 + rand() * 0.25, 0.085, 1);
+  // Copa redonda e irregular: 14 primarias con alcance, altura y largo distintos.
+  for (let i = 0; i < 14; i += 1) {
+    const angle = (i / 14) * Math.PI * 2 + rand() * 0.4;
+    const out = 0.8 + rand() * 0.9;
+    const lift = 0.85 + rand() * 0.65;
+    const start = new THREE.Vector3(Math.cos(angle) * 0.14, 0.3 + rand() * 0.55, Math.sin(angle) * 0.14);
+    const direction = new THREE.Vector3(Math.cos(angle) * out, lift, Math.sin(angle) * out);
+    grow(start, direction, 1.0 + rand() * 0.9, 0.085, 1);
   }
 
   // D) Fusión por paleta.
@@ -137,7 +162,7 @@ export function buildTreeGeometry(): TreeGeometry {
   for (const spec of specs) {
     const curve = new THREE.CatmullRomCurve3(spec.pts);
     const tubular = Math.min(48, Math.max(8, spec.pts.length * 3));
-    buckets[spec.tone].push(new THREE.TubeGeometry(curve, tubular, spec.radius, 6, false));
+    buckets[spec.tone].push(taper(new THREE.TubeGeometry(curve, tubular, spec.radius, 6, false), curve, tubular, 6, spec.fade ?? true));
   }
 
   const merge = (list: THREE.BufferGeometry[]) =>

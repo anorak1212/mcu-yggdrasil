@@ -2368,3 +2368,14 @@ ol {
 /* ---- Acto IV: el panel va a la derecha para no tapar el árbol ---- */
 .doom { left: auto; right: clamp(16px, 2.4vw, 30px); }
 .row__title { white-space: normal; overflow: visible; text-overflow: clip; }
+
+/* ---- Acto II horizontal: cinco hilos paralelos ---- */
+.fracture__lane { width: max-content; height: auto; }
+.fracture__lane .lane-label__name { font-size: 15px; white-space: nowrap; text-shadow: 0 1px 8px #03050c; }
+.fracture__lane .lane-label__name span { font-family: var(--font-sans); font-size: 9.5px; letter-spacing: 0.1em; color: var(--faint); text-transform: uppercase; margin-left: 4px; }
+.lane-card__title { font-size: 10.5px; line-height: 1.12; }
+.lane-card__year { font-size: 8.5px; }
+.lane-card__verdict { font-size: 8px; }
+.fracture__scroller { top: 64px; }
+.lane-card__title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 10px; }
+.lane-card__verdict { display: none; }

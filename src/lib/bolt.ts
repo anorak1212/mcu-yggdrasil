@@ -50,7 +50,7 @@ const fmt = (p: Pt) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
 
 export const rectCenter = (r: Rect): Pt => [r.x + r.w / 2, r.y + r.h / 2];
 
-export function buildBolt(from: Rect, to: Rect, style: BoltStyle, seed: number): Bolt {
+export function buildBolt(from: Rect, to: Rect, style: BoltStyle, seed: number, flat = false): Bolt {
   const a = rectCenter(from);
   const b = rectCenter(to);
   const dy = b[1] - a[1];
@@ -60,9 +60,13 @@ export function buildBolt(from: Rect, to: Rect, style: BoltStyle, seed: number):
   let c1: Pt;
   let c2: Pt;
   if (sameRow) {
-    const lift = 118;
-    c1 = [a[0] + dx * 0.12, a[1] - lift];
-    c2 = [b[0] - dx * 0.12, b[1] - lift];
+    const lift = (from.h / 2 + 18) / 0.75;
+    c1 = [a[0] + dx * 0.08, a[1] - lift];
+    c2 = [b[0] - dx * 0.08, b[1] - lift];
+  } else if (flat) {
+    // Abanico horizontal: sale en horizontal y llega en horizontal.
+    c1 = [a[0] + Math.abs(dx) * 0.55, a[1]];
+    c2 = [b[0] - Math.abs(dx) * 0.55, b[1]];
   } else {
     c1 = [a[0] + dx * 0.04, a[1] + dy * 0.58];
     c2 = [b[0] - dx * 0.04, b[1] - dy * 0.58];

@@ -38,7 +38,7 @@ export function buildTrack(vw: number, vh = 860): Track {
   const byWidth = vw < 640 ? 134 : vw < 1080 ? 154 : 174;
   // Cada mitad debe caber entre la barra superior (64) y la navegación inferior (100).
   const half = (vh - 64 - 88) / 2;
-  const byHeight = Math.floor((half - 28 - 62 - 10) / 1.5);
+  const byHeight = Math.floor((half - 28 - 78 - 10) / 1.5);
   const cardW = Math.max(96, Math.min(byWidth, byHeight));
   const start = Math.round(vw * (vw < 640 ? 0.5 : 0.46));
   const stops = chronicle.map((title, index) => ({

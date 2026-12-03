@@ -1,12 +1,10 @@
 /**
  * Genera src/data/canonTimeline.json, la base maestra de solo lectura.
  *
- * Entrada: src/data/_sources/marvelTimeline.json más la Saga Defenders agrupada.
- * Salida: un único archivo con los tres actos, los carriles del quiebre, las
- * ramas legacy, los saltos temporales explícitos y el catálogo de títulos.
- *
- * La clasificación (verde / amarillo / rojo), el año in-universe y el orden de
- * la lista maestra son la autoridad. Ningún otro dato los sobrescribe.
+ * Entrada: src/data/_sources/marvelTimeline.json (títulos, años, veredictos y
+ * errores de continuidad ya curados en el proyecto anterior).
+ * Salida: un único archivo con los tres actos, las ramas legacy, los saltos
+ * temporales explícitos y el catálogo de títulos. La aplicación no lee nada más.
  *
  * Ejecutar con: npm run data
  */
@@ -15,202 +13,61 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+
+/**
+ * El canon entregado (97 fichas, Doomsday 2028) manda sobre este generador,
+ * que aún produce una versión anterior de 91 fichas. Sin --force no se
+ * sobrescribe la base publicada.
+ */
+if (!process.argv.includes("--force")) {
+  console.log("canonTimeline.json se conserva tal cual. Este generador produce una versión anterior; usa --force solo si quieres reemplazarla.");
+  process.exit(0);
+}
+
 const RAW = new Map(
   JSON.parse(readFileSync(resolve(root, "src/data/_sources/marvelTimeline.json"), "utf8")).map((n) => [n.id, n]),
 );
 
-/** Sagas de Netflix agrupadas: una ficha por serie, no por temporada. */
-const SYNTHETIC = [
-  {
-    id: "daredevil-nf",
-    title: "Daredevil (Temporadas 1–3)",
-    releaseYear: 2015,
-    universe: "Earth-616",
-    continuityErrors: [],
-  },
-  {
-    id: "jessica-jones",
-    title: "Jessica Jones (Temporadas 1–3)",
-    releaseYear: 2015,
-    universe: "Earth-616",
-    continuityErrors: [],
-  },
-  {
-    id: "luke-cage",
-    title: "Luke Cage (Temporadas 1–2)",
-    releaseYear: 2016,
-    universe: "Earth-616",
-    continuityErrors: [],
-  },
-  {
-    id: "iron-fist",
-    title: "Iron Fist (Temporadas 1–2)",
-    releaseYear: 2016,
-    universe: "Earth-616",
-    continuityErrors: [],
-  },
-  {
-    id: "punisher-nf",
-    title: "The Punisher (Temporadas 1–2)",
-    releaseYear: 2016,
-    universe: "Earth-616",
-    continuityErrors: [],
-  },
-];
-SYNTHETIC.forEach((entry) => RAW.set(entry.id, entry));
-
-/* ------------------------------------------------------ lista maestra */
-
-const G = "green";
-const Y = "yellow";
-const R = "red";
-
-/** 96 fichas en el orden exacto de la lista maestra. */
-const MASTER = [
-  // Acto I · Sagrada Línea
-  ["first-avenger", "1943–1945", G],
-  ["captain-marvel", "1995", R],
-  ["iron-man", "2008", G],
-  ["iron-man-2", "2010", Y],
-  ["incredible-hulk", "2010", G],
-  ["thor", "2010", G],
-  ["avengers", "2012", G],
-  ["thor-dark-world", "2013", R],
-  ["iron-man-3", "2013", R],
-  ["winter-soldier", "2014", G],
-  ["guardians", "2014", G],
-  ["gotg-2", "2014", G],
-  ["age-of-ultron", "2015", G],
-  ["ant-man", "2015", Y],
-  ["civil-war", "2016", G],
-  ["black-widow", "2016", Y],
-  ["black-panther", "2016", G],
-  ["homecoming", "2016", Y],
-  ["doctor-strange", "2016–2017", G],
-  ["ragnarok", "2017", G],
-  ["ant-man-wasp", "2018", Y],
-  ["infinity-war", "2018", G],
-  ["endgame", "2023", G],
-
-  // Acto II · tronco multiversal y Saga Defenders
-  ["loki-s1", "Fuera del tiempo · 2012", G],
-  ["daredevil-nf", "2015–2017", G],
-  ["jessica-jones", "2015–2018", Y],
-  ["luke-cage", "2016–2017", Y],
-  ["iron-fist", "2016–2017", Y],
-  ["defenders", "2016", Y],
-  ["punisher-nf", "2016–2018", Y],
-  ["wandavision", "2023", G],
-  ["no-way-home", "2024", G],
-  ["multiverse-of-madness", "2024", G],
-  ["loki-s2", "Fuera del tiempo", G],
-
-  // Acto II · ramas
-  ["spider-man-2002", "2002", Y],
-  ["spider-man-2", "2004", Y],
-  ["spider-man-3", "2007", R],
-  ["amazing-spider-man", "2012", Y],
-  ["amazing-spider-man-2", "2014", Y],
-  ["venom", "2018", R],
-  ["venom-carnage", "2021", R],
-  ["morbius", "2022", R],
-  ["madame-web", "2003", R],
-  ["venom-last-dance", "2024", R],
-  ["kraven", "2024", R],
-  ["first-class", "1962", G],
-  ["origins-wolverine", "1845–1980", R],
-  ["x-men", "2003", G],
-  ["x2", "2003", G],
-  ["last-stand", "2006", G],
-  ["the-wolverine", "2013", Y],
-  ["days-of-future-past", "2023 · Reinicio 1973", G],
-  ["apocalypse", "1983", R],
-  ["dark-phoenix", "1992", R],
-  ["deadpool", "2016", Y],
-  ["deadpool-2", "2018", Y],
-  ["new-mutants", "2020", R],
-  ["logan", "2029 · Futuro", G],
-  ["blade", "1998", Y],
-  ["blade-2", "2002", R],
-  ["blade-trinity", "2004", R],
-  ["daredevil-2003", "2003", Y],
-  ["elektra-2005", "2005", R],
-  ["fantastic-four-2005", "2005", Y],
-  ["rise-silver-surfer", "2007", Y],
-  ["deadpool-wolverine", "2024 · El Vacío", G],
-
-  // Actos III-IV · copa del árbol y convergencia
-  ["fantastic-four-first-steps", "1960s · Tierra-828", G],
-  ["far-from-home", "2024", G],
-  ["brand-new-day", "2026", G],
-  ["falcon-winter-soldier", "2024", Y],
-  ["hawkeye", "2024", Y],
-  ["eternals", "2024", Y],
-  ["shang-chi", "2024", R],
-  ["love-and-thunder", "2024", Y],
-  ["wakanda-forever", "2025", G],
-  ["moon-knight", "2025", Y],
-  ["ms-marvel", "2025", R],
-  ["she-hulk", "2025", R],
-  ["werewolf-by-night", "2025", Y],
-  ["gotg-holiday", "2025", Y],
-  ["secret-invasion", "2026", R],
-  ["the-marvels", "2026", R],
-  ["quantumania", "2026", Y],
-  ["gotg-3", "2026", Y],
-  ["echo", "2025", R],
-  ["agatha-all-along", "2026", G],
-  ["daredevil-born-again", "2026", G],
-  ["born-again-s2", "2027", G],
-  ["punisher-one-last-kill", "2027", Y],
-  ["ironheart", "2026", R],
-  ["brave-new-world", "2027", Y],
-  ["thunderbolts", "2027", G],
-  ["wonder-man", "2027", Y],
-  ["visionquest", "2027", G],
-  ["avengers-doomsday", "2027", G],
-  ["avengers-secret-wars", "2028", G],
-];
-
-const MASTER_MAP = new Map(MASTER.map(([id, year, importance]) => [id, { year, importance }]));
-
-/** Matices que la lista añade a la etiqueta base. */
-const NOTES = {
-  endgame: "Indispensable. Punto de quiebre de la Sagrada Línea.",
-  "thor-dark-world": "No ver para nada. Resumen por curiosidad.",
-  "iron-man-3": "No ver para nada. Resumen por curiosidad.",
-  "daredevil-nf": "Indispensable. Conecta directamente con Born Again.",
-  "loki-s2": "Indispensable. Nace el Árbol Yggdrasil.",
-  logan: "Indispensable. Ser Ancla de la Tierra-10005.",
-  "deadpool-wolverine": "Indispensable. Triple conexión desde Loki T2, Deadpool 2 y el eco de Logan 2029.",
-  "secret-invasion": "No ver para nada. Resumen por curiosidad.",
-  "the-marvels": "No ver para nada. Buscar resumen.",
-};
-
-const BASE_VERDICT = {
-  green: "Indispensable.",
-  yellow: "Buscar resumen.",
-  red: "No ver para nada.",
-};
-
 /* ------------------------------------------------------------------ actos */
 
-const ACT1 = MASTER.slice(0, 23).map(([id]) => id);
+/** Acto I: la línea sagrada, estrictamente cronológica. */
+const ACT1 = [
+  "first-avenger",
+  "captain-marvel",
+  "iron-man",
+  "iron-man-2",
+  "incredible-hulk",
+  "thor",
+  "avengers",
+  "thor-dark-world",
+  "iron-man-3",
+  "winter-soldier",
+  "guardians",
+  "gotg-2",
+  "age-of-ultron",
+  "ant-man",
+  "civil-war",
+  "black-widow",
+  "black-panther",
+  "homecoming",
+  "doctor-strange",
+  "ragnarok",
+  "ant-man-wasp",
+  "infinity-war",
+  "endgame",
+];
 
+/**
+ * Acto II: el quiebre. Loki rompe el haz y de él se desprenden todos los
+ * carriles. Cada carril es una rama física del tablero, no una lista suelta.
+ */
 const ACT2_LANES = [
   {
     id: "central",
-    label: "Tronco Multiversal",
-    caption: "Loki, Wanda y la grieta madre · Tierra-616",
+    label: "Loki y el Caos Multiversal",
+    caption: "La grieta madre · Tierra-616",
     tone: "gold",
-    ids: ["loki-s1", "wandavision", "no-way-home", "multiverse-of-madness", "loki-s2"],
-  },
-  {
-    id: "defenders",
-    label: "Saga Defenders · Netflix",
-    caption: "Daredevil, Jessica, Luke, Danny y Frank",
-    tone: "emerald",
-    ids: ["daredevil-nf", "jessica-jones", "luke-cage", "iron-fist", "defenders", "punisher-nf"],
+    ids: ["far-from-home", "loki-s1", "wandavision", "no-way-home", "multiverse-of-madness", "loki-s2"],
   },
   {
     id: "raimi",
@@ -236,7 +93,7 @@ const ACT2_LANES = [
   {
     id: "fox-original",
     label: "X-Men Fox · Línea Original",
-    caption: "Tierra-10005 · 1845-2023",
+    caption: "Tierra-10005 · 1944-2023",
     tone: "violet",
     ids: [
       "first-class",
@@ -283,7 +140,6 @@ const ACT2 = [...new Set(ACT2_LANES.flatMap((lane) => lane.ids))];
 
 /** Arcos etiquetados entre carriles. Solo se dibujan si ambos extremos existen. */
 const JUMPS = [
-  ["loki-s1", "daredevil-nf", "Bifurcación Netflix 616", "violet"],
   ["loki-s1", "spider-man-2002", "Bifurcación 96283", "violet"],
   ["loki-s1", "amazing-spider-man", "Bifurcación 120703", "violet"],
   ["loki-s1", "venom", "Bifurcación 688", "violet"],
@@ -313,7 +169,7 @@ const BRANCHES = {
   spiderman: {
     label: "Spider-Man",
     title: "La Telaraña del Multiverso",
-    caption: "Tierra-96283 · Tierra-120703 · Tierra-688 · Tierra-616",
+    caption: "Tierra-96283 · Tierra-120703 · Tierra-688 · Tierra-1610B",
     ids: [
       "spider-man-2002",
       "spider-man-2",
@@ -321,7 +177,6 @@ const BRANCHES = {
       "amazing-spider-man",
       "amazing-spider-man-2",
       "no-way-home",
-      "far-from-home",
       "brand-new-day",
       "venom",
       "venom-carnage",
@@ -402,6 +257,7 @@ const BRANCHES = {
       "thunderbolts",
       "wonder-man",
       "visionquest",
+      "born-again-s3",
     ],
   },
   doomsday: {
@@ -414,21 +270,16 @@ const BRANCHES = {
 
 /* ---------------------------------------------------- saltos temporales */
 
+/**
+ * Aristas explícitas entre universos. Solo se conservan las que apuntan a un
+ * título existente; el resto se descarta al montar el archivo.
+ */
 const CONNECTIONS = [
   // el haz se rompe
   ["endgame", "loki-s1"],
   ["endgame", "far-from-home"],
   ["loki-s1", "loki-s2"],
   ["loki-s2", "avengers-doomsday"],
-  // saga defenders
-  ["loki-s1", "daredevil-nf"],
-  ["daredevil-nf", "jessica-jones"],
-  ["jessica-jones", "luke-cage"],
-  ["luke-cage", "iron-fist"],
-  ["iron-fist", "defenders"],
-  ["defenders", "punisher-nf"],
-  ["punisher-nf", "daredevil-born-again"],
-  ["defenders", "daredevil-born-again"],
   // telaraña
   ["far-from-home", "no-way-home"],
   ["spider-man-2002", "no-way-home"],
@@ -468,7 +319,6 @@ const CONNECTIONS = [
   ["wandavision", "multiverse-of-madness"],
   ["wandavision", "visionquest"],
   ["daredevil-born-again", "born-again-s2"],
-  ["born-again-s2", "punisher-one-last-kill"],
   ["multiverse-of-madness", "avengers-doomsday"],
   ["visionquest", "avengers-doomsday"],
   ["quantumania", "avengers-doomsday"],
@@ -477,6 +327,50 @@ const CONNECTIONS = [
   ["shang-chi", "avengers-doomsday"],
   ["avengers-doomsday", "avengers-secret-wars"],
 ];
+
+/* ------------------------------------------------------------ correcciones */
+
+/**
+ * Ajustes editoriales sobre los datos crudos. Lo que no aparece aquí conserva
+ * el veredicto ya curado en la fuente.
+ */
+const OVERRIDES = {
+  "captain-marvel": {
+    importance: "red",
+    userVerdict:
+      "Prescindible. Su única función real es presentar a Carol antes de Endgame; el resto es relleno de 1995.",
+  },
+  "what-if-s1": {
+    importance: "yellow",
+    userVerdict: "Antología animada. Aporta tono y variantes, no trama que sostenga el árbol.",
+  },
+  "far-from-home": {
+    userVerdict: "Epílogo del Blip y primera mentira sobre el multiverso. Puerta del Acto II.",
+  },
+  "spider-man-2002": {
+    userVerdict: "El origen que enseñó a Hollywood a adaptar cómics. Canon por No Way Home.",
+  },
+  "venom-last-dance": {
+    importance: "red",
+    userVerdict:
+      "Cierre de una trilogía que nunca supo qué tono quería. Solo cuenta el simbionte que queda en la Tierra-616.",
+  },
+  "daredevil-2003": {
+    importance: "red",
+    userVerdict: "Evitar. El Matt Murdock de Affleck sobrevive al Vacío por pura obstinación del guion.",
+  },
+  "elektra-2005": {
+    importance: "red",
+    userVerdict: "Evitar. Spin-off sin película que lo sostenga.",
+  },
+  "deadpool-wolverine": {
+    userVerdict:
+      "La paradoja del Ser Ancla resuelta a golpes. Nodo central del árbol y puerta de Doomsday.",
+  },
+  "avengers-doomsday": {
+    userVerdict: "El cruce que debería reunir el multiverso. Todas las ramas llegan aquí.",
+  },
+};
 
 /* ------------------------------------------------------------------ montaje */
 
@@ -512,9 +406,7 @@ for (const [key, spec] of Object.entries(BRANCHES)) {
   }
 }
 
-const masterOrder = MASTER.map(([id]) => id);
-const branchIds = Object.values(BRANCHES).flatMap((b) => b.ids ?? b.lanes.flatMap((l) => l.ids));
-const allIds = [...new Set([...masterOrder, ...branchIds])];
+const allIds = [...ACT1, ...ACT2, ...Object.values(BRANCHES).flatMap((b) => b.ids ?? b.lanes.flatMap((l) => l.ids))];
 
 const missing = allIds.filter((id) => !RAW.has(id));
 if (missing.length) throw new Error(`Ids sin datos crudos: ${missing.join(", ")}`);
@@ -539,35 +431,34 @@ for (const id of allIds) {
   if (seen.has(id)) continue;
   seen.add(id);
   const source = RAW.get(id);
-  const master = MASTER_MAP.get(id);
-  const importance = master?.importance ?? source.importance ?? "yellow";
-  const timelineYear = master?.year ?? source.timelineYear;
+  const override = OVERRIDES[id] ?? {};
+  const act = actOf.get(id) ?? 3;
   titles.push({
     id,
     title: source.title,
-    timelineYear,
+    timelineYear: source.timelineYear,
     releaseYear: source.releaseYear,
-    universe: toSpanish(source.universe ?? "Earth-616"),
+    universe: toSpanish(source.universe),
     branch: branchOf.get(id),
-    importance,
-    userVerdict: NOTES[id] ?? BASE_VERDICT[importance],
+    importance: override.importance ?? source.importance,
+    userVerdict: override.userVerdict ?? source.userVerdict,
     continuityErrors: source.continuityErrors ?? [],
     connections: connections.get(id) ?? [],
     poster: existsSync(resolve(root, `public/posters/${id}.webp`)),
-    act: actOf.get(id) ?? 3,
+    act,
     lane: laneOf.get(id) ?? null,
   });
 }
 
 const file = {
-  version: "4.0.0",
+  version: "3.0.0",
   generated: new Date().toISOString().slice(0, 10),
   policy:
-    "Solo lectura. 100% live-action: Tierra-616, Saga Defenders de Netflix y ramas legacy adoptadas. Sin animación ni Marvel Television de ABC (Agents of S.H.I.E.L.D., Inhumans, Runaways, Cloak & Dagger, Helstrom). Daredevil: Born Again T3 excluida por decisión editorial.",
+    "Solo lectura. 100% live-action: Tierra-616 y ramas legacy adoptadas. Sin animación (What If…?, X-Men '97, Spider-Verse, I Am Groot, Marvel Zombies, Your Friendly Neighborhood Spider-Man, Eyes of Wakanda) ni Marvel Television (Agents of S.H.I.E.L.D., Inhumans, Runaways, Cloak & Dagger, Helstrom).",
   legend: {
     green: "Indispensable",
-    yellow: "Buscar resumen",
-    red: "No ver para nada",
+    yellow: "Saltable / Extra",
+    red: "Evitar",
   },
   acts: {
     act1: {
@@ -581,7 +472,7 @@ const file = {
       id: "act2",
       numeral: "Acto II",
       title: "El Quiebre Eléctrico",
-      caption: "Loki rompe el haz: tronco, Defenders y todas las ramas legacy",
+      caption: "Loki rompe el haz y de él caen todas las ramas legacy",
       ids: ACT2,
       lanes: ACT2_LANES,
       jumps,

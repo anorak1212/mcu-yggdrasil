@@ -181,11 +181,11 @@ export function Convergence({
   onOpen: (title: CanonTitle) => void;
   mobile: boolean;
 }) {
-  const titles = ["avengers-doomsday"]
+  const titles = ["avengers-doomsday", "avengers-secret-wars"]
     .map((id) => getTitle(id))
     .filter((title): title is CanonTitle => Boolean(title));
 
-  const upcoming = ["brand-new-day", "visionquest", "wonder-man", "born-again-s2"]
+  const upcoming = ["brand-new-day", "visionquest", "wonder-man", "born-again-s2", "born-again-s3"]
     .map((id) => getTitle(id))
     .filter((title): title is CanonTitle => Boolean(title));
 
@@ -210,7 +210,7 @@ export function Convergence({
           </button>
         ))}
       </div>
-      <p className="convergence__sub">Estrenos 2026 – 2027</p>
+      <p className="convergence__sub">Estrenos 2027 – 2028</p>
       <ul className="convergence__upcoming">
         {upcoming.map((title) => (
           <li key={title.id}>
@@ -244,7 +244,7 @@ export function DoomsdayPanel({
 }) {
   const doom = getTitle("avengers-doomsday");
   const secrets = getTitle("avengers-secret-wars");
-  const releases = ["brand-new-day", "visionquest", "wonder-man", "born-again-s2", "punisher-one-last-kill"]
+  const releases = ["brand-new-day", "visionquest", "wonder-man", "born-again-s2", "punisher-one-last-kill", "born-again-s3"]
     .map((id) => getTitle(id))
     .filter((title): title is CanonTitle => Boolean(title));
 
@@ -263,7 +263,7 @@ export function DoomsdayPanel({
         <p className="doom__eyebrow">Acto IV · La convergencia final</p>
         <h2 className="doom__title">Avengers: Doomsday</h2>
         <p className="doom__caption">
-          Los cuatro emblemas vierten su energía en un solo monolito. 2027.
+          Los cuatro emblemas vierten su energía en un solo monolito. 2028.
         </p>
       </header>
 
@@ -297,7 +297,7 @@ export function DoomsdayPanel({
         ))}
       </div>
 
-      <p className="doom__sub">Estrenos live-action 2026 – 2027</p>
+      <p className="doom__sub">Estrenos live-action 2027 – 2029</p>
       <div className="rows">
         {releases.map((title) => (
           <Row key={title.id} title={title} onOpen={onOpen} />

@@ -12,9 +12,9 @@ import {
   totalErrors,
   type CanonTitle,
 } from "./lib/canon";
-import { asset } from "./lib/asset";
 import type { EmblemKey } from "./lib/frame";
 import { usePrefersReducedMotion } from "./lib/motion";
+import { asset } from "./lib/asset";
 
 type View = "line" | "fracture" | "tree";
 
@@ -109,6 +109,7 @@ export default function App() {
         <CosmicScene
           mode={view === "tree" ? "tree" : "line"}
           doom={view === "tree" && doom}
+          paused={view === "fracture"}
           focus={focus}
           progress={view === "fracture" ? 0.82 : progress}
           tear={view === "fracture"}
@@ -141,7 +142,7 @@ export default function App() {
         <div className="topbar__tools">
           <p className="topbar__count">
             {view === "fracture"
-              ? `${fractureTitles.length} títulos · 8 carriles`
+              ? `${fractureTitles.length} títulos · 5 carriles`
               : `${totalErrors} fallos de continuidad`}
           </p>
           <div className="help">
@@ -169,7 +170,7 @@ export default function App() {
                   tablero. Un póster abre su ficha con año cronológico y fallos de continuidad.
                 </p>
                 <p>
-                  El Acto II se arrastra con el ratón: ocho carriles, rayos violetas de bifurcación y
+                  El Acto II se arrastra con el ratón: cinco carriles horizontales, rayos violetas de bifurcación y
                   saltos dorados. En el árbol, un emblema acerca la cámara a su rama.
                 </p>
                 <p>Los veredictos son de solo lectura.</p>
